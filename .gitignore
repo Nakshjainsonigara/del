@@ -1,3 +1,25 @@
+# General
+.DS_Store
+*.log
+.env
+.env.example
+storage/
+
+# Python / Backend
+.venv/
+__pycache__/
+*.pyc
+anssolver_backend.egg-info/
+model_config.toml
+
+# Node.js / Frontend
+node_modules/
+dist/
+bun.lockb
+package-lock.json
+vite-env.d.ts
+
+# User added
 backend/.env
 backend/.venv
 backend/storage
