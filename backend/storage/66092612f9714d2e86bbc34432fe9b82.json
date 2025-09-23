@@ -1,0 +1,788 @@
+{
+  "id": "66092612f9714d2e86bbc34432fe9b82",
+  "metadata": {
+    "title": "Cambridge International AS & A Level",
+    "subject": "MATHEMATICS",
+    "grade": "AS & A Level",
+    "year": "May/June 2023",
+    "source_filename": "2023 May_June Paper 3 Variant 3 Question Paper.pdf"
+  },
+  "status": "ready",
+  "question_pdf_path": "/Users/nakshjain/Documents/Anssolver/backend/storage/66092612f9714d2e86bbc34432fe9b82/question.pdf",
+  "marking_pdf_path": "/Users/nakshjain/Documents/Anssolver/backend/storage/66092612f9714d2e86bbc34432fe9b82/marking.pdf",
+  "questions": [
+    {
+      "id": "66f0c2f80f9a4fe098cdd8905290f359",
+      "question_number": "1",
+      "prompt_latex": "Solve the equation $\\ln(x + 5) = 5 + \\ln x$. Give your answer correct to 3 decimal places.",
+      "marks": 4.0,
+      "diagram": null,
+      "answer_latex": "\\begin{solution}\nGoal: Solve the equation \\(\\ln(x + 5) = 5 + \\ln x\\) for \\(x\\), giving the answer to 3 decimal places.\n\n1. Rearrange the equation to group the logarithmic terms on one side.\n\\[\n\\ln(x + 5) - \\ln x = 5\n\\]\nApply the quotient rule for logarithms, \\(\\ln a - \\ln b = \\ln\\left(\\frac{a}{b}\\right)\\). \\textbf{M1*}\n\\[\n\\ln\\left(\\frac{x+5}{x}\\right) = 5\n\\]\n\n2. To remove the natural logarithm, take the exponential of both sides of the equation (base \\(e\\)). This gives a correct equation in \\(x\\). \\textbf{DM1} \\textbf{A1}\n\\[\n\\begin{aligned}\ne^{\\ln\\left(\\frac{x+5}{x}\\right)} &= e^5 \\\\\n\\frac{x+5}{x} &= e^5\n\\end{aligned}\n\\]\n\n3. Now, solve this equation for \\(x\\).\n\\[\n\\begin{aligned}\nx+5 &= x e^5 \\\\\n5 &= x e^5 - x \\\\\n5 &= x(e^5 - 1) \\\\\nx &= \\frac{5}{e^5 - 1}\n\\end{aligned}\n\\]\n\n4. Calculate the numerical value of \\(x\\) and round it to 3 decimal places.\n\\[\nx \\approx 0.033918...\n\\]\nRounding to 3 decimal places gives \\(x = 0.034\\). \\textbf{A1}\n\nThe solution to the equation, correct to 3 decimal places, is \\(x = 0.034\\).\n\\end{solution}",
+      "answer_explanation": null,
+      "answer_status": "generated",
+      "approved": false,
+      "sub_questions": []
+    },
+    {
+      "id": "64e8bd401c3840e784f2c155a7ff878b",
+      "question_number": "2",
+      "prompt_latex": "Find the quotient and remainder when $2x^4 \u2013 27$ is divided by $x^2 + x + 3$.",
+      "marks": 3.0,
+      "diagram": null,
+      "answer_latex": "\\begin{solution}\nGoal: Find the quotient and remainder when \\(2x^4 - 27\\) is divided by \\(x^2 + x + 3\\).\n\n1. We will use polynomial long division. It is helpful to write the dividend as \\(2x^4 + 0x^3 + 0x^2 + 0x - 27\\) to account for the missing powers of \\(x\\).\n\n2. First, divide the leading term of the dividend (\\(2x^4\\)) by the leading term of the divisor (\\(x^2\\)) to get the first term of the quotient, \\(2x^2\\). Then multiply and subtract:\n\\[ (2x^4 + 0x^3 + 0x^2 + 0x - 27) - 2x^2(x^2 + x + 3) = -2x^3 - 6x^2 - 27 \\]\n\n3. Next, divide the leading term of the result (\\(-2x^3\\)) by \\(x^2\\) to get the second term of the quotient, \\(-2x\\). The quotient has the form \\(2x^2 - 2x + \\dots\\). \\textbf{M1} We multiply and subtract again:\n\\[ (-2x^3 - 6x^2 - 27) - (-2x)(x^2 + x + 3) = -4x^2 + 6x - 27 \\]\n\n4. Finally, divide the leading term of the new result (\\(-4x^2\\)) by \\(x^2\\) to get the third term of the quotient, \\(-4\\). This gives the complete quotient \\(2x^2 - 2x - 4\\). \\textbf{A1}\n\n5. We find the remainder by performing the final subtraction:\n\\[ (-4x^2 + 6x - 27) - (-4)(x^2 + x + 3) = (-4x^2 + 6x - 27) - (-4x^2 - 4x - 12) = 10x - 15 \\]\nThe remainder is \\(10x - 15\\). \\textbf{A1}\n\nConclusion: The quotient is \\(2x^2 - 2x - 4\\) and the remainder is \\(10x - 15\\).\n\\end{solution}",
+      "answer_explanation": null,
+      "answer_status": "generated",
+      "approved": false,
+      "sub_questions": []
+    },
+    {
+      "id": "acaac8b8907f4c1cbce135b792e26f85",
+      "question_number": "3",
+      "prompt_latex": "On a sketch of an Argand diagram, shade the region whose points represent complex numbers $z$ satisfying the inequalities $|z - 3 - i| \\le 3$ and $|z| > |z \u2013 4i|$.",
+      "marks": 4.0,
+      "diagram": null,
+      "answer_latex": "\\begin{solution}\nGoal: To identify and shade the region on an Argand diagram representing complex numbers \\(z\\) that satisfy both given inequalities.\n\n1. The first inequality is \\(|z - 3 - i| \\le 3\\), which can be written as \\(|z - (3 + i)| \\le 3\\). This inequality describes the set of points \\(z\\) whose distance from the complex number \\(3+i\\) is less than or equal to 3. This region is a circle including its interior.\n   The centre of the circle is at the point corresponding to \\(3+i\\), which is \\((3, 1)\\) on the Argand diagram. \\textbf{B1}\n   The radius of the circle is \\(3\\). \\textbf{B1}\n   The boundary of this region, the circle itself, is included because of the \\(\\le\\) sign.\n\n2. The second inequality is \\(|z| > |z - 4i|\\). This describes the set of points \\(z\\) that are farther from the origin (\\(0\\)) than from the complex number \\(4i\\).\n   The boundary of this region is the set of points equidistant from the origin \\((0,0)\\) and the point \\((0,4)\\) (which represents \\(4i\\)). This boundary is the perpendicular bisector of the line segment connecting these two points.\n   The midpoint of the segment is \\(\\left(\\frac{0+0}{2}, \\frac{0+4}{2}\\right) = (0, 2)\\). Since the segment is vertical, the perpendicular bisector is a horizontal line passing through this midpoint.\n   The equation of this line is \\(y=2\\), or \\(\\text{Im}(z) = 2\\). \\textbf{B1}\n   The inequality \\(|z| > |z - 4i|\\) corresponds to the region on the side of the line that is closer to \\(4i\\), which is the region above the line, i.e., where \\(y > 2\\). The boundary line is not included because of the strict inequality \\(>\\).\n\n3. The required region is the intersection of the two regions found above. This is the area that is inside or on the circle with centre \\((3, 1)\\) and radius \\(3\\), and also strictly above the line \\(y=2\\).\n   On a sketch, this region is the segment of the circle that lies above the horizontal line \\(y=2\\). The boundary consists of a solid circular arc (part of the circle) and a dashed straight line segment (part of the line \\(y=2\\)). Shading this specific area correctly satisfies the condition. \\textbf{B1}\n\nConclusion: The required region is the segment of the circle with centre \\((3,1)\\) and radius \\(3\\) that lies above the line \\(y=2\\).\n\\end{solution}",
+      "answer_explanation": null,
+      "answer_status": "generated",
+      "approved": true,
+      "sub_questions": []
+    },
+    {
+      "id": "03b56623407d4953a51c3a22300d2736",
+      "question_number": "4",
+      "prompt_latex": "The parametric equations of a curve are\n\\[ x = \\frac{\\cos\\theta}{2 - \\sin\\theta}, \\quad y = \\theta + 2\\cos\\theta. \\]\nShow that $\\frac{dy}{dx} = (2 - \\sin\\theta)^2$.",
+      "marks": 5.0,
+      "diagram": null,
+      "answer_latex": null,
+      "answer_explanation": null,
+      "answer_status": "pending",
+      "approved": false,
+      "sub_questions": []
+    },
+    {
+      "id": "374a2f4328f742dea8e7ebb54b1bfe3f",
+      "question_number": "5",
+      "prompt_latex": "The diagram shows the part of the curve $y = x^2 \\cos 3x$ for $0 \\le x \\le \\frac{1}{6}\\pi$, and its maximum point M, where $x = a$.",
+      "marks": null,
+      "diagram": {
+        "description": "A graph showing the curve y = x^2 cos(3x) from x=0 to x=pi/6. The curve starts at the origin O, rises to a maximum point M at x=a, and then falls to cross the x-axis at pi/6. The axes are labeled x and y.",
+        "python_code": "import matplotlib.pyplot as plt\nimport numpy as np\n\n# Create the figure and axes\nfig, ax = plt.subplots(figsize=(6, 4))\n\n# Define the curve\nx = np.linspace(0, np.pi/6, 400)\ny = x**2 * np.cos(3*x)\n\n# Plot the curve\nax.plot(x, y, color='black')\n\n# --- Find and mark the maximum point M ---\n# The x-coordinate 'a' of the maximum M is approx 0.36\na_val = 0.36\ny_max = a_val**2 * np.cos(3 * a_val)\n\n# Add a vertical dashed line from M to the x-axis\nax.plot([a_val, a_val], [0, y_max], 'k--', linewidth=0.8)\n\n# Annotate the point M\nax.text(a_val, y_max + 0.005, 'M', ha='center', va='bottom', fontsize=12)\n\n# --- Style the axes to match the diagram ---\n# Set axis limits\nax.set_xlim(-0.1, 0.7)\nax.set_ylim(-0.02, 0.1)\n\n# Move the left and bottom spines to pass through (0,0)\nax.spines['left'].set_position('zero')\nax.spines['bottom'].set_position('zero')\n\n# Hide the top and right spines\nax.spines['right'].set_color('none')\nax.spines['top'].set_color('none')\n\n# Add arrows to the end of the axes\nax.plot(0.7, 0, \">k\", transform=ax.get_yaxis_transform(), clip_on=False)\nax.plot(0, 0.1, \"^k\", transform=ax.get_xaxis_transform(), clip_on=False)\n\n# --- Add labels and ticks ---\n# Axis labels\nax.set_xlabel('x', fontsize=12, loc='right')\nax.set_ylabel('y', fontsize=12, loc='top', rotation=0, labelpad=-10)\n\n# Origin label\nax.text(-0.03, -0.005, 'O', fontsize=12, ha='center', va='top')\n\n# Ticks and labels on the x-axis\nax.set_xticks([a_val, np.pi/6])\nax.set_xticklabels(['$a$', '$\\u03c0/6$'], fontsize=12)\nax.tick_params(axis='x', which='major', pad=5)\n\n# Remove y-axis ticks\nax.set_yticks([])\n\nplt.show()",
+        "image_base64": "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PXrqn+kYO3bsdL9u3nnnjZYtW8aCCy6YHek8HUsuuWQstNBCUVFRUev/LgDAnBM4AQAwW3766af473//Gx988EF2DB48OIYOHZodw4YNi3HjxuX6z5tvvvmiXbt2U49ll1022rdvnx3LL798NG3aNNd/HgAw9wROAADMUAqQXn311XjllVfi7bffnhow1aaff/45C7jSMa0UNqXgad111516rLnmmkIoAChYRWWa9wwFSk9D09PKZMiQIdG2bduiSwKABmnixInx+uuvx7PPPpsFTCloSoFTuWnRokVssMEGsemmm8Zmm20W66+/vgAKAGqZwInCCZwAoBjpbWCasfTEE0/Ek08+Gc8880zWZykPqefSlJ5MVXszpTBo2n5MqY4xY8aU9HpK5+nIQ/rnbr311rHNNttkxxJLLJHL9wUAZkzgROEETgBQe1J/paeffjr69esX999/f3z55Zdz9H1SaLTccsvFqquuGiuuuGL2uzz9Dk9HOl988cWjSZO5694wfvz4rL4vvvgie4+QjnT+4YcfxsCBA+Orr76ao+/buXPn6NWrV3YstdRSc1UjADB9AicKJ3ACgJqVZgw99NBDWcj08MMPx48//jhbX59mKK233nrx29/+Njp06JCFTCuttFK2s9zcGDlyZJxxxhnZ+emnnx6tWrWara///vvv47333os33ngjWwr42muvxUcffTRb36NTp06x7777xu67757thgcA5EPgROEETgCQvzQ7qH///nHLLbdkM5lmZ+e41IQ79T9KvY/SkcKlRo0alcV7gBEjRsSAAQOyPlTpSI3OZ0WzZs1i++23jwMPPDC6dOlSI/++ANCQCJwonMAJAPKR3ta98MILceutt0afPn2yGUCzIv0e3mqrrWLLLbeMLbbYItq0aRP15T3A8OHDs+DtkUceiccee2yW+kItv/zycfjhh8f+++8fCy+8cO41AUBDIHCicAInAJg73333Xdx4441x1VVXxaBBg2ap/1JaSrbDDjtks3pWXnnlao286+N7gDTrKzVHv+uuu+K+++6baSDXvHnzbLnd8ccfn83yAgBmncCJwgmcAGD2pbdwaelYCplSgJLClF/TtGnTbBbTjjvuGD169Miaejfk9wATJkzIZjzdcMMN2ZLDX/vfL4VxKZw78cQTs4bjAMDMCZwonMAJAGbd2LFjs75MF198cbZT28xstNFGsddee8Uuu+wSiyyySNQldeU9QJrpdMcdd8SVV14Z77777q++NoV2f/3rX2ODDTaotfoAoBwJnChcXXmzCQB12TfffBP/+te/siM1xv41aYlcWgq25557xjLLLBN1VV17D5DeFr/44ovZ/8Z9+/bNZkHNSGosnoKntDQRAKhO4ETh6tqbTQCoSz744IO44IILsllNv7bTXNplrVevXnHooYfGxhtvXEhPpvr0HiA1G//nP/8ZV1xxxa82Gt9pp53i3HPPjRVXXLFW6wOAus5+rwAAddA777wTu+66a6y22mpx3XXXzTBsSkHH+eefH8OGDct2p9tkk03KImxK5p133iwkS0c6r0vSTn3nnHNOfPHFF/GPf/xjhjv33XPPPdG+ffs46qijZjrzDAAaEjOcKFxdfroJALXtjTfeiLPOOivbRe3XbL311nHcccdlS7saNfIMsTZ6Z1199dXZbKavvvpquq9p2bJlnHnmmXH44YdHkyZNar1GAKhLvDsBAKgjQVP37t1j3XXXnWHYlJbN7b///tnsp7TDWrdu3YRNtSTNwDr66KPj008/jQsvvHC6DdjT0rvf//73sfbaa8dzzz1XSJ0AUFd4hwIAUKAPP/wwWzqXgqaHH354uq9ZcMEF45RTTonBgwfHv//97+jQoUOt18n/gqdjjz02Pv744/jDH/4Q88wzT7XXpJ3uNt1009hvv/3iu+++K6ROACiawAkAoKAl5QcffHDWoyntiDY9Cy20ULYTWgqa/va3v8Xiiy8e9W3nvc6dO2dHOi8nrVq1ypbXDRo0KPbaa6/pvuamm26KVVddNW6//fZsBzwAaEgETgAAtWjkyJFx4oknxgorrBDXXnttTJo0qdprFl100axh9eeffx6nn356Fm7UR+PHj4+XX345O9J5OVpqqaWyHQTTEro11lij2v3USHzPPfeM7bbbLmvsDgANhcAJAKAWTJw4Ma644opsV7m069n0dp1LwdKUoOnkk0/OltJRHjbeeOOsD9ell1463f/f0nLJtBSyT58+hdQHALVN4AQAUMNSg++11lorjjjiiPj222+r3W/RokX88Y9/zBpSp6BpvvnmK6RO5k7ame6oo46KDz74IHbYYYdq93/44YfYbbfdYp999skajANAfSZwAgCowYbgaSlV165d4/33359uQHHkkUfGJ598EmeffXbWs4nyt8QSS8S9994bd99993T7bqUleGn53bPPPltIfQBQGwROAAA5GzNmTJx66qnZEqqHHnpouq/Zaaed4r///W9cdtll9a4ZOP/7/3jgwIGx++67V7v3xRdfxOabb57tdDdhwoRC6gOAmiRwAgDI0f333x/t27fPZixNL0jo2LFjPPPMM9nsl+WXX76QGqk9adZa2qXu1ltvjZYtW5bcSzvX/f3vf48tttgivvzyy8JqBICaIHACAMjBZ599Fj169IiePXvG4MGDq91Ps5iuu+66eO2112LTTTctpEaKk3aqe+edd6b7//3zzz8fa6+9tiV2ANQrAicAgLncfS7NUkmzmh588MHp9mk66aSTYtCgQXHAAQdE48aNC6mzLkozfi644ILsmHb2T3201FJLxZNPPpn999K0adOSe19//XVsueWW2b008wkAyl1Fpd9oFGzo0KHRrl277HzIkCHRtm3boksCgFny9ttvZyHSf/7zn+neT7NZ/vWvf2VhFFSVZrr16tUr6+U0rbTD3Q033NAgQjgA6i8znAAAZtO4cePiT3/6U6y77rrTDZt+85vfZDuRPf3008Impmu99dbL/tvp1q1btXv33XdfrL/++vHxxx8XUhsA5EHgBAAwG1588cVYa6214qyzzsqW01VVUVERRx11VLb73F577ZVdw4wsssgi2S6Gf/3rX6v9t/Lhhx9modNzzz1XWH0AMDcETgAAs+Cnn36Ko48+OjbaaKMsUJrWqquuGi+88EJceuml0apVq0JqLMdl9SloSUc6b4gaNWoUp59+ejzyyCNZAFXV999/H1tttVXceOONhdUHAHNK4AQAMBMpSFpjjTXin//8Z7WGzqkpeFpe9+abb0bnzp0Lq5Hy1rVr12yJXfrvrKoJEyZE796945RTTonJkycXVh8AzC6BEwDADIwfPz77oL/JJpvEZ599Vu3+OuusE6+//nqcccYZMc888xRSI/VrF7vnn38+tttuu2r3zjnnnNhll11izJgxhdQGALNL4AQAMB3vv/9+1kMnfdCfdmZJ8+bNs+3rX3755VhzzTULq5H6Z4EFFsiahh977LHV7t1zzz3RpUuXGDlyZCG1AcDsEDgBAFSRwqWLLroom7301ltvVbu/4YYbxjvvvBMnnnhitpwO8ta4ceO48MIL48orr8zOp13emWbcDR8+vLD6AGBWCJwAAP6/IUOGxNZbbx3HHXdcjBs3ruRe06ZNs9lOzz77bKy44oqF1UjDceihh0b//v2jZcuWJePvvvtuFnx+8sknhdUGADMjcAIAiIi+fftGhw4d4qmnnqp2b7XVVotXX301Tj755GozTqAmpV3qBgwYEG3atCkZTz3FUuj09ttvF1YbAPwagRMA0KCNHTs2DjvssNh1111j1KhR1e6n2U6pMfhaa61VSH2QgtC0lG6FFVYoGf/6669j0003zQIpAKhrBE4AQIP1wQcfZI3Br7rqqmr32rVrl812uuCCC7Im4eSvdevW8eKLL2ZHOmfGll122WwHu2mDzxSSpkbiTz75ZGG1AcD0CJwAgAansrIyrr/++lh33XWzfjjT2muvvbLG4Jtvvnkh9TUU88wzT3Tu3Dk70jm/7je/+U0888wz2aymqn755ZfYbrvt4oknniisNgCYlsAJAGhQfvzxx9hnn33igAMOiDFjxpTca9GiRdxwww1xyy23RKtWrQqrEWYkNRBPjcR79uxZLXTq0aNHPP7444XVBgBVCZwAgAbjzTffjHXWWSduvfXW6fbJSb2a9ttvv0Jqa4jSToAvvfRSdky7KyAzlpZ43nXXXbHbbrtVC5223377eOyxxwqrDQCmEDgBAA3Cv//972zp1kcffVTtXmoa/sorr8Sqq65aSG0N1YgRI2KDDTbIjnTOrGvSpEk2E2/33XcvGRc6AVBXCJwAgHotfQA/5JBD4sADD6w2i2bBBReMPn36xBVXXBHzzjtvYTXCnIZON998c+yxxx4l4+m/c6ETAEUTOAEA9dbgwYNjo402imuuuabavd/+9rfx1ltvxS677FJIbZBX6HTTTTfFnnvuWS102nHHHbMdAAGgCAInAKBeSrM71l577XjjjTeq3fv9738fAwYMyLaah/oQOt14443VQqfUFH/bbbeNt99+u7DaAGi4BE4AQL0yefLkOOuss6Jbt27x/fffV9uF7rbbbotLLrkkmjVrVliNUFsznUaNGhVdunSZbu8yAKhJAicAoN4YOXJktl38n/70p6isrCy5t9JKK2WNwaftdwP1RePGjeOGG26I7bbbrmT8m2++ia233jqGDh1aWG0ANDwCJwCgXvjwww9j/fXXjwcffLDavdTL5rXXXovVV1+9kNqgtjRt2jRrhL/ppptW62eWZjp9++23hdUGQMMicAIAyt4jjzyShU2DBg0qGW/UqFGcd955cffdd2c70kFDkHZcvP/++2OdddYpGf/ggw+ypaY//vhjYbUB0HAInACAspWWzf3jH//IlhClXjVVtW7dOh5//PE46aSToqKiorAambG2bdtm/x+mI52TnxSw9u/fP1ZZZZWS8dREf9ddd40JEyYUVhsADYPACQAoS7/88kvsu+++ceKJJ2aNwqvq2LFjvP7667HFFlsUVh8UbdFFF81C16WWWqpkPAVRRx55ZLU+ZwCQJ4ETAFB2vvzyy6xHzS233FLtXpq98fzzz1f7kA0NUZo59sQTT2ThU1XXXHNN/P3vfy+sLgDqP4ETAFBW0k5z6667brz66qvV7v3tb3+LO+64I1q0aFFIbcye1EvowgsvzA59hWrOiiuumPV0at68ecn4ySefnP28AEBNqKg0l5aCpS1627Vrl50PGTJEDwcAZijtvrXffvtly+mqmn/++ePWW2+N7bffvrDamH3eA9Su1Dx/l112KVlK16xZs3jyySdjo402KrQ2AOofM5wAgDovfUA+++yzY7fddqsWNi233HLx8ssvC5tgJnbeeeesyX5V48ePj549e8aHH35YWF0A1E8CJwCgTksfiA844IA49dRTq91LTcHT0rrVVlutkNqg3Bx77LFZw/Cqvv/+++jevXv2JwDkReAEANRZ6QNwly5d4oYbbqh279BDD81221pkkUUKqQ3KUUVFRVx88cWx3XbblYx/8sknsfvuu8fEiRMLqw2A+kXgBADUSR9//HF07tw5nn322WofmC+44IK44ooromnTpoXVB+WqSZMmcfvtt8faa69dMv7444/HH/7wh8LqAqB+ETgBAHXO888/H506dYpBgwaVjKfd5+6555447rjjsuAJmDOp0X7auW7xxRcvGU87Bt50002F1QVA/SFwAgDqlLRN+5ZbbhnfffddyXibNm3iueeeix122KGw2qA+WXLJJbMAN+1UV9UhhxyS9UYDgLkhcAIA6ow0u2KPPfbIGoVXteaaa2YfgNdZZ53CaiN/KehIM9nSMW3oQe1Iy1avvPLKkrFx48bFjjvuGMOHDy+sLgDKX0Vl2mcYCjR06NBo165ddj5kyJBo27Zt0SUBUMsmT54cJ5xwQlx00UXV7qXds1K/mQUWWKCQ2qAh+P3vfx+XXnppydj6668fzzzzTDRv3rywugAoX2Y4AQCFSrMp9txzz+mGTWn79n79+gmboIalRvybb755ydgrr7ySBVEAMCcETgBAYUaOHBndunWLO++8s9q9c889N5tx0bhx40Jqg4Yk7fjYp0+fWGaZZUrGr7nmmrj55psLqwuA8iVwAgAKMWzYsNhkk02yJTvTbtmedslK27Pbia5+S43hd9lll+yYtkk8tW/RRRfNZhSm3SCrOuyww+L9998vrC4AypPACQCodenDa2pW/O6771bbqv3hhx+OffbZp7DaqD1jx46Nu+66KzvSOcVbY4014uqrry4ZGzNmTPTq1St++umnwuoCoPwInACAWjVgwIDYaKONso0iqlp88cXjueeei6233rqw2oCIvfbaKw499NCSsf/+979xyCGHhP2GAJhVAicAoNbcfffdWaCUejdVtdJKK8WLL74YHTt2LKw24H8uvvjiWHvttUvG0m6RV155ZWE1AVBeBE4AQK249tprY9ddd812pauqU6dO8cILL8Syyy5bWG1AqebNm0ffvn2jZcuWJePHHHNMvP7664XVBUD5EDgBADXu/PPPj4MPPjgmT55cMr799tvHk08+mTUrBuqW5ZZbLm688caSsfHjx2dN3qedpQgA0xI4AQA1JvV7+eMf/xgnnXRStXupH0xaYjftjlhA3dGzZ8844YQTSsY+//zzbOc6/ZwA+DUCJwCgRkyaNCn7UHruuedWu3fqqadmvWCaNGlSSG3ArDv77LOzRv9V3XnnnXHTTTcVVhMAdZ93eQBA7tKym7333jvrATOtCy64II477rhC6qJumX/++ePYY4+dek7d1LRp06xh+BprrBE//PDD1PEjjzwyNtxww1hhhRUKrQ+Auqmi0lxYCjZ06NBo165ddp62yG7btm3RJQEwF37++efYeeed49FHHy0Zb9SoUdY4fP/99y+sNmDO3XPPPdnPdlXrrbde1vQ/hVIAUJUldQBAbtLsh6233rpa2NSsWbO46667hE1Qxnbaaaes+X9Vr732Wvz5z38urCYA6i4znCicGU4A9cPw4cOja9eu8e6775aMzzfffNGvX7/YcsstC6sNyG8G4zrrrBMffvjh1LGKiopst8nNN9+80NoAqFvMcAIA5trgwYNj4403rhY2LbzwwvHUU08Jm5hhSJkeNKUjnVP3pQD5tttuK1lCl55f77PPPvHdd98VWhsAdYvACQCYKx999FEWNn3yyScl40suuWQMGDAgfvvb3xZWG3V/J8Nhw4ZlRzqnPKy99tpxzjnnlIyl/w8POeSQLHwCgETgBADMsYEDB8Ymm2ySLYmuKu1a9fzzz0f79u0Lqw2oOWl3wdSvbdqm4mn2EwAkAicAYI689dZbsemmm8ZXX31VMt6hQ4dsZtMyyyxTWG1AzUq7Tt54442x6KKLlowfddRR8eWXXxZWFwB1h8AJAJhtr776atYg+Ntvvy0ZT82En3766Vh88cULqw2oHW3atIkrrriiZGzkyJHZTnaW1gEgcAIAZkuavbTVVltlHyyr2mCDDbKdqhZZZJHCagNqV69evWKPPfYoGXv44Yfj3//+d2E1AVA3CJwAgFn2xBNPRNeuXePHH38sGd9ss83i0UcfjZYtWxZWG1CMyy67rNqsxtTjKe1eCUDDJXACAGbJgw8+GNttt12MHTu2ZLxbt27ZjIb555+/sNqA4iy88MJx7bXXloylUPqAAw6IyZMnF1YXAMUSOAEAM3XXXXfFjjvuGOPGjSsZ79mzZ9x3330x77zzFlYb5R1U9OnTJzvSOeWre/fuWcBU1VNPPVWtxxMADUdFpY5+FGzo0KHRrl277Dxtq922bduiSwKgittvvz323nvvajMVdtttt7j55pujadOmhdUG1B2jRo3KdqlM7+emaNGiRbz99tuxwgorFFobALXPDCcAYIZuvfXW6YZNvXv3zu4Jm4ApUg+3aZuFjxkzxq51AA2UwAkAmK5bbrkl9t1332ph0+GHHx7XXXddNG7cuLDaqB8mTpyYzXRORzqn/KUdLI844oiSsWeeecaudQANkMAJAKgmLZWbXth09NFHx+WXXx6NGnkLwdz76quvsmX16Ujn1A/nnXdeLL300iVjJ5xwQgwfPrywmgCofd4tAgAlbrrppthvv/2qLYFJ25xfdNFFUVFRUVhtQN2Xdqy88sorS8ZGjhwZv//97wurCYDaJ3ACAKa68cYbs/5M04ZNxx9/fFxwwQXCJmCWdOvWLev/Nu1ul2lXSwAaBoETAJC54YYbYv/9968WNqWlMOeff76wCZgtaUbkoosuWjJ25JFHZrvZAVD/CZwAgLj++uvjgAMOqBY2nXjiifH3v/9d2ATMthQ2XXzxxSVjX375ZZx88smF1QRA7RE4AUADl3aPOvDAA6uFTSeddFLW/FfYBMypPffcM1teV1Xq7zRgwIDCagKgdgicAKABu+6666YbNqUZCOeee66wCZgr6e+QFDDNN998JeMHH3xwjBs3rrC6AKh5AicAaKCuvfbaOOigg6qN//GPf4yzzz5b2ATkYumll46//e1vJWMffvhh/OMf/yisJgBqXkXltI80oZYNHTo02rVrl50PGTIk2rZtW3RJAA0ibEozDKZ1yimnxFlnnSVsolZMnDgxvvrqq+x88cUXjyZNmhRdEjVk0qRJscEGG8Srr746dax58+YxcODAWHbZZQutDYCaYYYTADQwN954YxxyyCHVxk899VRhE7UqBUzpQVM6hE31W+PGjbOldY0a/e/jxy+//BJHH310oXUBUHMETgDQgNx2222x//77V+vZ9Kc//SnOPPNMYRNQYzp27BhHHnlkydgDDzwQ999/f2E1AVBzLKmjcJbUAdSOu+66K3bfffdsaUtVp512WpxxxhnCJmrdmDFj4qGHHsrOu3fvHi1atCi6JGrYqFGjYuWVV46vv/66pMdTWlrn/3+A+sUMJwBoAPr16xd77LFHtbDpD3/4g7CJwnz//fex6667Zkc6p/5r2bJltWbhgwcPrtZUHIDyJ3ACgHru4Ycfjl122SVr0FzVMcccE+ecc46wCahVe+21V2y66aYlY+eff362cx0A9YfACQDqsccffzx22mmnmDBhQsn4EUccERdeeKGwCah16e+df/3rXyWN4tPfUUcddVS1/nIAlC+BEwDUU08//XRsv/32MW7cuJLxgw46KC699FJhE1CY9u3bx7HHHlsy9sQTT0SfPn0KqwmAfAmcAKAeev7552O77bbLth2var/99ourrrqqZGtygCKcfvrp1TaLOeGEE+Lnn38urCYA8uPdJgDUMy+//HJsu+222Q5gVaWm4dddd52wCagT5p9//rj44our7V7897//vbCaAMiPd5wAUI+88cYb0a1bt/jxxx9Lxnfeeee46aabonHjxoXVBjCt1GNuq622KhlLgVPauQ6A8iZwAoB64u23346tt946Ro0aVTLes2fPuP3220sa9EJdkALQJZdcMjuEoQ1T6iV30UUXlcy8TEuB//CHPxRaFwBzT+AEAPXABx98kM0S+OGHH0rG09K6O++8M5o2bVpYbTAjbdq0yZZQpSOd0zCtvvrqcfjhh5eMpb+3BgwYUFhNAMw9gRMAlLlPP/00C5u+/fbbkvE02+nuu++OeeaZp7DaAGbFX//611hooYVKxo4++uiYNGlSYTUBMHcETgBQxtLMkC233DK+/PLLkvFNN9007rvvvmjevHlhtQHMqkUWWSTOOOOMkrE333wzbrjhhsJqAmDuCJwAoEx988032cymzz//vGS8U6dO8eCDD0aLFi0Kqw1mxciRI+O4447LjnROw3bYYYdF+/btS8ZOOeWUan3pACgPAicAKEOpV1OXLl3iww8/LBlfa6214uGHH862G4e67qeffsoaRqcjndOwpY0NLr744mrB+llnnVVYTQDMOYETAJSZH3/8MbbZZptsV7qqVllllXj00Uer9UEBKBep99z2229fMnbJJZfERx99VFhNAMwZgRMAlJGxY8dmH8ZeeeWVkvFll102nnjiiVhsscUKqw0gD//4xz9KdtacMGFC/PGPfyy0JgBmn8AJAMrE+PHjo1evXvHMM8+UjC+xxBLx5JNPxpJLLllYbQB5WXHFFeOYY44pGUs7br744ouF1QTA7BM4AUAZmDhxYuy9995Zf6aqWrdunYVNaYYTQH2RmoUvvPDCJWMnnnhiVFZWFlYTALNH4AQAddzkyZPjoIMOir59+5aMt2rVKh577LGsdxNAfZL+fvvTn/5UMpZmON17772F1QTA7BE4AUAdlp7m//73v48bb7yxZHy++eaLRx55JNuVDqA+OuKII2K55ZYrGTv55JOznk4A1H0CJwCo48tKLr/88pKxeeaZJ+6///7o1KlTYXVBHuadd96sL1k60jlU1axZszjnnHNKxtJudVdffXVhNQEw6yoqLYSmYEOHDo127dpl50OGDIm2bdsWXRJAnXD22WfHqaeeWjLWpEmTuO+++6J79+6F1QVQW9JHlRSuv/rqqyW96z7++ONYcMEFC60NgF9nhhMA1EH//Oc/q4VNjRo1ittuu03YBDQYFRUVcf7555eMjRgxIv7+978XVhMAs0bgBAB1zM033xxHH310tfHrrrsudtlll0JqAijKJptsEttvv33J2IUXXhjDhg0rrCYAZk7gBAB1yEMPPRT7779/tfFLL700evfuXUhNUFO++eab6Ny5c3akc5iR8847Lxo3bjz1euzYsdV2sQOgbhE4AUAd8cILL2QzmCZNmlStl9NRRx1VWF1QU8aPHx8vv/xydqRzmJFVVlklDjrooJKxtHvnwIEDC6sJgF8ncAKAOuDdd9+N7bbbLntqX9Xxxx+fbQMO0ND95S9/ifnmm2/q9eTJk+P0008vtCYAZkzgBAAF++yzz6Jr164xcuTIkvH99tsva4ybmuYCNHSLL754HHfccSVjd999d7z++uuF1QTAjAmcAKBAqW9Nly5dYvjw4SXjabbTNddck+1MB8D/Zn0utNBCJWOnnXZaYfUAMGPexQJAQUaPHh3dunWLjz/+uGR8o402ij59+kTTpk0Lqw2gLmrZsmW1ZcaPPvpoPPvss4XVBMD0CZwAoAC//PJL7LDDDvHmm2+WjHfo0CEeeOCBmHfeeQurDaAuS5sopOV1VZ166qlRWVlZWE0AVCdwAoBalnah22uvveLpp58uGV922WWzJ/WtWrUqrDaAuq5FixbVltGlXT4feeSRwmoCoDqBEwDUovQE/rDDDot77rmnZHyxxRaLxx57LNq0aVNYbVDE8qgLLrggO9I5zKqDDz44lllmmWqznNLOdQDUDRWV5p5SsKFDh0a7du2y8yFDhkTbtm2LLgmgxqQPRGeffXbJ2IILLhjPPPNMdOzYsbC6AMrNjTfeGL179y4Zu/POO2PXXXctrCYA/scMJwCoJRdffHG1sGmeeeaJfv36CZsAZtPee+8dq666asnYn/70p5g4cWJhNQHwPwInAKgFt9xySxx77LElY40aNYo77rgjNttss8LqAihXjRs3jjPPPLNkbNCgQXHTTTcVVhMA/yNwAoAa9vDDD8f+++9fbfzqq6/OdqqDhrysvqKiIjvSOcyunXbaKdZZZ52SsbPOOismTJhQWE0A/B+BEwDUoLRzUq9evaot8TjnnHPiwAMPLKwugPoghZUpYKrqs88+i5tvvrmwmgD4PwInAKgh7733Xmy33XYxduzYkvHjjjsu/vCHPxRWF0B90rVr1+jcuXPJmFlOAMUTOAFADfj888+zD0EjR44sGd93333j/PPPz57KAzD30t+nf/nLX0rGzHICKJ7ACQBy9s0330SXLl3iyy+/LBnv3r17XHvttVmzcADys/XWW5vlBFDHeMcLADkaPXp0bLPNNvHRRx+VjG+44YbRp0+faNq0aWG1AdRXZjkB1D0CJwDIyS+//JLtOvef//ynZLxDhw7xwAMPRIsWLQqrDaC+M8sJoG4ROAFADiZNmhR77bVXPP300yXjyyyzTPTv3z8WWmihwmoDaAjMcgKoWwROADCXKisr4/DDD4977rmnZHyxxRaLxx57LJZYYonCaoO6rHXr1vHiiy9mRzqHuWWWE0DdIXACgLn0pz/9Ka655pqSsQUWWCCb2bTiiisWVhfUdfPMM08WDqQjncPcMssJoO4QOAHAXLjkkkvib3/7W8lYs2bN4v7774+OHTsWVhdAQ2WWE0DdIHACgDl06623xjHHHFMy1qhRo7jjjjtis802K6wuKBfjxo2Ll156KTvSOdTkLKfbbrutsJoAGiKBEwDMgUceeSR69+5dbfyqq66KHXfcsZCaoNyMGDEiNthgg+xI55DnLKdOnTqVjJ1zzjnZBg8A1A6BEwDMptTgeOedd46JEyeWjJ999tlx0EEHFVYXAP+b5XTaaaeVjH344Ydx7733FlYTQEMjcAKA2fDee+9F9+7dY+zYsSXjxx57bJx88smF1QVAqW233TbWXHPNag8G0s6iANQ8gRMAzKLPP/88unbtGiNHjiwZ33vvveMf//hH9kQdgLoh/Z18yimnlIy9+eab8eijjxZWE0BDInACgFnwzTffRJcuXeLLL78sGU+znf79739nzcIBqFvS8ucVV1yxZGzanUUBqBneHQPATPz444/Z0oyPPvqoZDw1Ou7Tp080bdq0sNoAmLHGjRtXW+78/PPPx4ABAwqrCaChEDgBwK/45ZdfYocddog33nijZHz11VePBx98MFq0aFFYbQDMXFr23K5du2q9nACoWQInAJiBtH12+qDy1FNPlYwvvfTSWQ+QhRZaqLDaAJg1zZo1ixNPPLFkrH///tUeJACQL4ETAExH2sXoiCOOiLvvvrtkvHXr1vH444/HEkssUVhtUF+0bds2+1lLRzqHmnLQQQfFYostVjJ2zjnnFFYPQEMgcAKA6Tj99NPj6quvLhlbYIEFsqfi0zagBaBum3feeePYY48tGbvnnnvigw8+KKwmgPpO4AQA0/jnP/8ZZ511VrUlGf369Yu11167sLoAmHOHH354tGzZcup1mll37rnnFloTQH0mcAKAKm699dY4+uijS8YaNWoUt99+e2y++eaF1QX1dQfICy+8MDvSOdSkFDb97ne/Kxm77bbbYsiQIYXVBFCfCZwA4P975JFHonfv3tXGr7zyythpp50KqQnqs1GjRsXxxx+fHekcalp6oJCW100xceLEuOSSSwqtCaC+EjgBQES89NJLsfPOO2cfPqr629/+FgcffHBhdQGQn0UXXTQOOOCAkrGrrroqRo4cWVhNAPWVwAmABu/999+P7t27x9ixY0vGjznmmPjjH/9YWF0A5O+4447LlkpP8dNPP2WhEwD5EjgB0KANHjw4unbtGj/88EPJ+N577x0XXHBBVFRUFFYbAPlbbrnlshmtVaVldePGjSusJoD6SOAEQIM1YsSI6NKlSwwbNqxkfJtttol///vfJU/AAag/TjzxxJLr4cOHZw3EAciPd9IANEhpR6xtt902Bg0aVDLeuXPn6Nu3bzRt2rSw2gCoWeutt15sttlmJWPnn39+TJ48ubCaAOobgRMADU5aNrHDDjvE66+/XjK+2mqrxYMPPhjzzTdfYbUBUMwspw8++CAefvjhwuoBqG8ETgA0KJMmTcr6Mz311FMl40svvXQ8+uijsfDCCxdWGzQ0zZo1i06dOmVHOofalJZPr7766tVmOQGQD4ETAA1GZWVlHHnkkXHXXXeVjLdu3Toee+yxWHLJJQurDRqixRZbLF566aXsSOdQm9KmECeccELJ2HPPPRevvPJKYTUB1CcCJwAajD//+c/Vtr6ef/7545FHHomVVlqpsLoAKMYee+xR7WGDWU4A+RA4AdAg/POf/4wzzzyzZCwt4enXr1+ss846hdUFQHHS74Gjjz66ZOyee+6Jjz/+uLCaAOoLgRMA9V7a6nraDxRpKUUa32KLLQqrCxq67777LnbZZZfsSOdQhEMOOSQWXHDBkuXXl1xySaE1AdQHAicA6rX+/fvHfvvtV238yiuvjJ133rmQmoD/M3bs2KynWjrSORShZcuWceihh5aMXX/99TFy5MjCagKoDwROANRbqRFxCpUmTpxYMn7WWWdlT7QBIPnd734XjRs3nnr9888/x7XXXltoTQDlTuAEQL30/vvvR/fu3WPMmDEl42lp3SmnnFJYXQDUPe3atYtevXqVjF166aXVHlgAMOsETgDUO4MHD46uXbvGDz/8UDK+1157xYUXXpj1bwKAqo455piS6y+++CLuvffewuoBKHcCJwDqlREjRkSXLl1i2LBhJePbbLNN1pOjUSO/+gCorlOnTrH++uuXjF188cWF1QNQ7rzrBqDe+PHHH2PbbbeNQYMGlYx37tw5+vbtG02bNi2sNgDqvmOPPbbk+sUXX4xXX321sHoAypnACYB6Ydy4cbHjjjvG66+/XjLevn37ePDBB2O++eYrrDYAysNOO+0Ubdu2LRkzywlgzgicACh7kyZNir333juefPLJkvGllloqHn300Vh44YULqw2Ysfnnnz+bUZKOdA5FSzNhjzrqqJKxNEN26NChhdUEUK4qKisrK4sugoYt/QJPO4MkQ4YMqfZUCeDXpF9jRxxxRFx55ZUl44suumi88MILsdJKKxVWGwDl5/vvv8/em1bd5fTkk0+Oc845p9C6AMqNGU4AlLU///nP1cKmNFPikUceETYBMNvSrNj99tuvZOyqq64qCaAAmDmBEwBl69JLL40zzzyzZKxZs2Zx3333xbrrrltYXQCUt6OPPrrk+ocffoibbrqpsHoAypHACYCydPvtt8fvf//7krGKioq49dZbY8sttyysLmDWDR8+PFtKn450DnXFyiuvnO16Om3z8MmTJxdWE0C5ETgBUHb69+8f++67b7XxK664Inr16lVITcCcNfwfNmxYdqRzqEuOOeaYkusPP/yw2uYUAMyYwAmAsvLyyy/HzjvvHBMnTiwZT0vrDj300MLqAqB+2WqrraJ9+/YlY5dddllh9QCUG4ETAGVj4MCB0b1792qNW3/3u9/FqaeeWlhdANQ/aZn2UUcdVTL2wAMPxOeff15YTQDlROAEQFn44osvomvXrtl21VXtueeeWV+N9MEAAPK0zz77xIILLjj1urKyMlu+DcDMCZwAqPNGjBgRXbp0iaFDh5aMd+vWLa6//vpo1MivMwDyN//880fv3r1Lxq699toYO3ZsYTUBlAvv0AGo03788cdsp6DUrLWqTp06xV133RXNmjUrrDYA6r8jjjii5DrNtL3jjjsKqwegXAicAKizxo0bFzvttFO8/vrrJeOpietDDz0U8803X2G1AdAwrLzyytks26ouvfTSbHkdADMmcAKgTkpbpO+9997xxBNPlIwvtdRS8eijj8bCCy9cWG1APtLPcZ8+fbLDzzR12bTNw998881s11QAZqyiUjRPwVJPlnbt2mXnQ4YMibZt2xZdElCw9KvpsMMOi6uvvrpkfNFFF43nn38+e9oMALX5EGSFFVYo2aEubVpx6623FloXQF1mhhMAdc5pp51WLWxKjVsffvhhYRMAta5x48bVejn17ds3vvrqq8JqAqjrBE4A1CkXXXRRnH322SVjqTH4fffdF+utt15hdQH5mzhxYjbTOR3pHOqyAw88MJo3bz71esKECXHNNdcUWhNAXSZwAqDOuOmmm+K4444rGWvUqFHcfvvtseWWWxZWF1Az0uyQtKw+HWaKUNelPmN77bVXydiVV16ZBU8AVCdwAqBOeOCBB+KAAw6oNn7VVVdlO9UBQNGOPPLIkusvv/wym4ELQHUCJwAK99xzz8Wuu+6aNWWt6txzz42DDjqosLoAoKqOHTvGhhtuWDJ2+eWXF1YPQF0mcAKgUG+99Vb06NEjfvnll5LxE044IU466aTC6gKAWZnl9Oyzz8Z///vfwuoBqKsETgAU5qOPPoquXbvG6NGjS8b333//+Pvf/x4VFRWF1QYA05OWebdu3bra8m8ASgmcAChE6nvRpUuX+Oabb0rGe/bsGVdffbWwCYA6aZ555qnWc/CGG26IsWPHFlYTQF0kcAKg1n3//ffZzKbPP/+8ZHzTTTeNO+64I5o0aVJYbQAwM4ccckjJ9ciRI6Nv376F1QNQFwmcAKhVP//8c2y33Xbx3nvvlYyvvfbacf/990fz5s0Lqw0AZsVyyy2XzdKt6sorryysHoC6SOAEQK0ZP3589OrVK1566aWS8RVXXDEeeeSRWHDBBQurDah9iy++eAwZMiQ70jmUk8MOO6zkOv1ue/vttwurB6CuETgBUCsmT54cvXv3jv79+5eML7HEEvHYY4/FYostVlhtQDHS8tm2bdtmh6W0lJs0Wzf9DqtK83CA/xE4AVDjKisr4+ijj47bb7+9ZHyhhRbKwqZlllmmsNoAYE40bdo0DjrooJKxW265JX766afCagKoSwROANS4M844Iy677LKSsRYtWsTDDz8cq622WmF1AcUaM2ZM1mg5Hekcyk0KnBo1+t9Hqh9//LHawxWAhkrgBECNSkHTX/7yl2pPhe+5557o1KlTYXUBdWPHyl133TU70jmUm3bt2kX37t1Lxq644opsZi9AQydwAqDG3HbbbfG73/2uZKyioiJuvvnm6Nq1a2F1AUBNNQ9/88034/XXXy+sHoC6QuAEQI144IEHYt999602fvnll8duu+1WSE0AkLf0AGXppZcuGbvyyisLqwegrhA4AZC7p59+OnbZZZeYNGlSyfiZZ54Zhx9+eGF1AUDeGjduHIccckjJWOrjNHLkyMJqAqgLBE4A5OqVV16J7bffPsaNG1cynnapO/XUUwurCwBqygEHHBBNmjSZej127NhsWTlAQyZwAiA37733XmyzzTbVtoTef//948ILL8z6NwFAfbP44otHz549S8auvfbawuoBqAsETgDk4pNPPomtt946fvjhh5LxnXfeOa6++uqSbaMBoL45+OCDqzUP/89//lNYPQBF8+4fgLk2dOjQ2GqrreKrr76q1kj11ltvLVlmAFC1982SSy6ZHekcyln6PbjUUkuVjJnlBDRkAicA5sqIESOymU2ff/55yfiGG24Yd999d8wzzzyF1QbUbW3atMkC63SkcyhnKTRNvZyqSg9dxowZU1hNAEUSOAEwx0aNGhXdunWL//73vyXjHTt2jIceeijmm2++wmoDgNqWehZW7Vc4evTouOuuuwqtCaAoAicA5kh6YtujR49q/SlWXnnl6N+/f7Rs2bKw2gCgCGlJXVpOXpVldUBDJXACYLaNHz8+awY+YMCAkvGll146nnjiiVhsscUKqw0oHyNHjozjjjsuO9I51AcHHXRQyXX6Xfnhhx8WVg9AUQROAMyWSZMmxd57753NYqrqN7/5TTz++OPRtm3bwmoDystPP/0UF110UXakc6gP0uzf1q1bl4xdd911hdUDUBSBEwCzrLKyMg499NDo27dvyXirVq3iscceixVXXLGw2gCgLmjWrFnst99+JWM33nhjNjsYoCEROAEwy2HTCSecUO0pbWoM/sgjj8Qaa6xRWG0AUJcceOCBJdfffPNNPPjgg4XVA1AEgRMAs+Sss86KCy+8sNpT3H79+kWnTp0KqwsA6ppVVlklNtxww5IxzcOBhkbgBMBMXXLJJXH66aeXjDVu3Dj69OkTW265ZWF1AUC5NA9/9NFHY8iQIYXVA1DbBE4A/Krrr78+jjnmmGrjN9xwQ/Ts2bOQmgCgrttll11igQUWmHo9efLk7HcnQEMhcAJghm6//fZqfSiSyy+/PNupDgCYvtTjcM899ywZS30QU/AE0BAInACYrnvvvTf22WefrFl4VWeffXYcccQRhdUF1B/zzjtv9OrVKzvSOdT3ZXWDBw+OZ599trB6AGpTReW0nySglg0dOjTatWuXnad17W3bti26JGjw+vfvH9tvv31MmDChZPzkk0+Oc845p7C6AKCcpI9aa665Zrz77rtTx/bdd9+48cYbC60LoDaY4QRAiaeffjp23HHHamHT73//+2x2EwAwayoqKqJ3794lY3fddVf8+OOPhdUEUFsETgBM9cILL0SPHj3il19+KRk/5JBD4uKLL87eOAMAs26vvfbKdnadYsyYMdG3b99CawKoDQInADKvv/56bLvttvHzzz+XjKc+TldccYWwCcjdN998E507d86OdA710W9+85vs92tVdqsDGgKBEwDxzjvvRJcuXWL06NEl46mR77///e9o1MivCyB/48ePj5dffjk70jnUV/vvv3/J9YABA+Ljjz8urB6A2uATBEAD99///je23nrr+OGHH0rGt9tuu7j11lujSZMmhdUGAPVB9+7dY5FFFikZ0zgcqO8ETgAN2CeffBJbbrlltaUsKYBK/SWaNWtWWG0AUF+k36epl9O0gdPkyZMLqwmgpgmcABqoL774Igubvvzyy5LxTTbZJO67775o3rx5YbUBQH0z7W51Q4YMyXaGBaivBE4ADdDw4cOzsGnw4MEl4+uvv348+OCD0aJFi8JqA4D6qGPHjrHmmmuWjGkeDtRnAieABmbEiBGx1VZbVWtWutZaa8UjjzwSCyywQGG1AUBDmuV09913x6hRowqrB6AmCZwAGpDUGDztRjdw4MCS8fbt28djjz0WCy20UGG1AUB9l/o4Vd2MY+zYsVnPRID6SOAE0ECMHDkyunbtGm+99VbJ+IorrhhPPPFEtG7durDagIapZcuWccEFF2RHOof6Lv2uTbvAVmVZHVBfVVRWVlYWXQQN29ChQ6Ndu3ZTmye2bdu26JKg3hk9enQ2s+mVV14pGV966aVjwIABU38GAYCa1a9fv9hhhx1KxgYNGpQ9AAKoT8xwAqjnfvzxx+jWrVu1sGmJJZaIp556StgEALVo2223rTar+MYbbyysHoCaInACqOdh0zbbbBMvvfRSyXibNm2yrZiXW265wmoDgIaoadOmWS+nqm655ZaYPHlyYTUB1ASBE0A99dNPP0X37t3jhRdeKBn/zW9+k81sWmmllQqrDWDKsvqKiorsSOfQUOy7774l14MHD47nn3++sHoAaoLACaAe+vnnn7OmpKk/U1WLLbZYNrNplVVWKaw2AGjo1lprrVhttdVKxm6++ebC6gGoCQIngHpmzJgx0aNHj3j22WdLxhdddNFsZtOqq65aWG0AQGSz+vbee++Ssb59+8Yvv/xSWE0AeRM4AdQjY8eOjZ49e2azmKpaZJFFsrBp2qepAEAxUh+nFDxNMWrUqHjggQcKrQkgTwIngHoiPRVN2yw/8cQTJeMLL7xwPPnkk9GhQ4fCagMASqVdYjfbbLNqzcMB6guBE0A9CZt23HHHeOyxx0rGF1pooSyAWnPNNQurDQCYvn322afk+uGHH45vv/22sHoA8iRwAihz48aNi169ekX//v1Lxlu1ahWPP/54dOzYsbDaAIAZ23nnnaN58+ZTrydOnBh33nlnoTUB5EXgBFDmYdMuu+wSDz30UMl4y5Yts9lO66yzTmG1AQC/bsEFF8yWw1dltzqgvhA4AZTxMrqddtqpWoPR9Ob10UcfjfXWW6+w2gBmRevWrePFF1/MjnQODdG0y+peeeWVGDRoUGH1AORF4ARQxrvRpV4PVc0///zZ0rr111+/sNoAZtU888wTnTt3zo50Dg3R1ltvXS1w1TwcqA8ETgBlZsyYMdGjR49qDcIXWGCBLGxKH9wAgPLQtGnT2GOPPaoFTpWVlYXVBJAHgRNAGfn555+je/fu8eSTT1ZbRpcCqA033LCw2gDmpA/dSy+9lB3pHBqqaZfVffbZZ/HCCy8UVg9AHgROAGXixx9/jG222SaeeeaZarvRPfHEE9GpU6fCagOYEyNGjIgNNtggO9I5NFRpk49VVlmlZEzzcKDcCZwAysDo0aOjW7duMWDAgJLxhRZaKJvtpEE4AJSvioqKarOc+vTpY+YfUNYETgB13KhRo6JLly7ZLk5VLbLIIvHUU0/F2muvXVhtAEA+9tprr5LrkSNHxiOPPFJYPQBzS+AEUIf98MMPsdVWW2VbJFeVdrN5+umnY6211iqsNgAgP0svvXRssskmJWO33357YfUAzC2BE0Ad9d1338WWW24Zr7/+esn4b37zmyxs6tChQ2G1AQD5m3a3uvvvvz/r4QhQjgROAHXQt99+m4VNb775Zsl4mzZtsqbhq622WmG1AQA1o1evXtGkSZOp17/88kvcd999hdYEMKcETgB1zNdffx2bb755vP322yXjSyyxRBY2TbuLDQBQPyy66KLRtWvXkjHL6oByJXACqEOGDBmS9W947733SsbbtWsXzz77bKy00kqF1QYA1P6yusceeyxGjBhRWD0Ac0rgBFBHfPLJJ7HxxhvHoEGDqjURTWHTCiusUFhtADWhbdu2UVlZmR3pHIjo2bNnzDvvvFOvJ02aFH379i20JoA5IXACqAMGDhyYhU2DBw8uGV9++eWzsGnZZZctrDYAoPbMP//8sf3225eMWVYHlCOBE0DBUmPwTTfdNIYPH14yvuqqq8Zzzz2XzXACABqOPffcs+T6+eefjy+++KKwegDmhMAJoEAvvfRS1iA87UpXVceOHbOZTalROEB9lbZ7v/DCC7PD1u/wP926dYuFFlqoZOyOO+4orB6AOSFwAijI008/HVtvvXWMGjWqZLxz587x1FNPRevWrQurDaA2pL//jj/++OyY9u9CaMiaNWsWO++8c8nYbbfdVlg9AHNC4ARQgIcffji23Xbb+Pnnn0vG02yntBtNq1atCqsNAKh7y+refvvtrOcjQLkQOAHUsrvvvjt22GGH+OWXX0rGUwD10EMPZc1CAYCGbZNNNqm2tF7zcKCcCJwAatENN9wQu+66a0yYMKFkPE2bv/fee0u2QQYAGq7GjRvHbrvtVm1ZXWVlZWE1AcwOgRNALUlNcffff/+YPHlyyfi+++6bNQJN/RoAAGa0rO7TTz+NV199tbB6AGaHwAmghqUnkaecckrWFHdahx12WFx//fXRpEmTQmoDAOquddZZJ1ZYYYWSMc3DgXIhcAKoQZMmTcpCpXPOOafavZNOOin+9a9/RaNG/ioGAKqrqKioNsupb9++2fsLgLrOpxyAGjJu3LjYY4894uqrr65277zzzsuO9EYSoKFKS4k7deqUHZYVw/TtvvvuJdfDhw+P559/vrB6AGaVwAmgBvz000/Ro0eP7ClkVWk207XXXpvNbgJo6BZbbLF46aWXsiOdA9Wtuuqq0aFDh5KxPn36FFYPwKwSOAHk7LvvvoutttoqHn/88ZLx9PQ+BVAHHnhgYbUBAOVn2t3q7rrrrpg4cWJh9QDMCoETQI6GDRsWm2yySbzyyisl4/PPP3888sgjsdNOOxVWGwBQnnbdddeS62+++Saee+65wuoBmBUCJ4CcfPTRR7HhhhvGwIEDS8YXWWSReOqpp2KLLbYorDaAujojdJdddsmOdA5M34orrhgdO3YsGbvzzjsLqwdgVgicAHLw6quvxgYbbBCDBw8uGW/btm3W2HO99dYrrDaAumrs2LHZ0qB0pHNg1pfV3X333TFhwoTC6gGYGYETwFx66KGHYvPNN49vv/22ZHzllVeOF154IVZZZZXCagMA6oc0E7CqNCvw6aefLqwegJkROAHMheuuuy569uwZY8aMKRlfZ511YsCAAbHUUksVVhsAUH8st9xy1WZMW1YH1GUCJ4A5UFlZGWeccUYcdNBBMWnSpJJ7Xbp0yZ44tm7durD6AID63zz8nnvuifHjxxdWD8CvETgBzKa0DfGhhx4af/7zn6vd22effeKBBx6IBRZYoJDaAICGs6xu5MiR8cQTTxRWD8CvETgBzIa0dG6nnXaKa665ptq9P/7xj3HjjTdGs2bNCqkNAKjfll566ejUqVPJmGV1QF0lcAKYRSNGjIgtttgim8FUVUVFRVx66aVx9tlnZ+cAALW1W919990X48aNK6wegBkROAHMgk8//TQ23HDDeOWVV0rG55lnnmw776OOOqqw2gDK1fzzzx/HHntsdqRzYPaX1Y0ePToeffTRwuoBmJGKytT5Fgo0dOjQaNeuXXY+ZMiQaNu2bdElQYlXX301evToEd98803JeKtWrbLZThtttFFhtQEADc/GG28czz///NTrPffcM2699dZCawKYlhlOAL/i7rvvjk033bRa2JRC0hdeeEHYBAAUvqzu/vvvj7FjxxZWD8D0CJwApiNN/jz//POjV69e8csvv5Tc69ChQ7z00kvRvn37wuoDABqunXfeuaRv5E8//RSPPPJIoTUBTEvgBDCNCRMmxGGHHRYnnXRStXtbbrllDBgwIJZccslCagOoT4YPH54tpU9HOgdmTZs2bbIZ2NPOygaoSwROAFWMGjUqunfvHldffXW1ewceeGD29LBly5aF1AZQ30yaNCmGDRuWHekcmPPm4amv5LSzsgGKJHAC+P8+//zzbCe6xx9/vNq9c889N6655ppo2rRpIbUBAFS14447liyr+/HHH6f7HgagKAIngP+/E12nTp3i/fffLxlv3rx59O3bN/7whz+UvKkDACh6WV16UFaVZXVAXSJwAhq89OZss802i6+//rpkfLHFFounn346axwOAFDXTPsepV+/fjF+/PjC6gGoSuAENOid6M4555ysB8K0Wwmvuuqq8fLLL2ezngAA6qKddtqp5HrkyJHx1FNPFVYPQFUCJ6BBGjNmTOy5555xyimnZMHTtDvRvfjii7HssssWVh8AwMy0a9eu2sOxu+66q7B6AKoSOAENztChQ2OTTTaJO+64Y4Y70bVq1aqQ2gAAZsfOO+9ccn3ffffFxIkTC6sHYAqBE9CgpGVy6623Xrzxxhsl46kh+HnnnWcnOoBatPDCC0efPn2yI50Dcx84fffdd/Hss88WVg/AFAInoMG48cYbY9NNN42vvvqqZHyBBRaIBx54IE466SQ70QHUohYtWmR99NKRzoHZl1oArLPOOiVjltUBdYHACaj3Jk2aFCeccEL07t272s4tK6ywQrzyyivRvXv3wuoDAMhzt7p77703e/8DUCSBE1Cvpd1atttuu7jggguq3dtqq62ysCntSAdA7Ut9ZlJfvXToOQP5Lav7+uuv44UXXiisHoBE4ATUW4MGDcp2bunfv3+1e0cffXTWHFzPEIDipCXOaZetdEy73BmYdSuuuGKsscYaJWOW1QFFEzgB9VK/fv2y5uAffvhhyXhqCH7ttdfGxRdfHE2aNCmsPgCAmlxWd/fdd8fkyZMLqwdA4ATUK6lfwWmnnRY77LBDjB49uuTeYostFk8//XQceOCBhdUHAFAbgdOXX36ZtQ4AKIrACag30jbAqfn33/72t2r31lprrXjttddiww03LKQ2AICalHpStm/fvmTMsjqgSAInoF74z3/+E+uuu248+uij1e7ttdde8fzzz8dSSy1VSG0AAEXMckqBU2VlZWH1AA2bwAkoezfeeGM2c+nzzz8vGU89mv75z3/GzTffHPPNN19h9QEAFLFb3RdffBFvvvlmYfUADZvACShb48aNiyOOOCJ69+4dv/zyS8m9xRdfPOvX9Lvf/S4qKioKqxEAoLZ06NAhll9++ZKxe+65p7B6gIZN4ASUpU8//TSb1XTFFVdUu5fG0xK7jTbaqJDaAACKkB6y7bjjjiVj9957b2H1AA2bwAkoO+mN09prrx1vvPFGtXtHHXVUPPXUU9GmTZtCagNg1qXZqEOGDMmOdA7MvWkDp4EDB8agQYMKqwdouAROQNkYP358HHPMMbHTTjvFqFGjSu41b94869V06aWXRrNmzQqrEYBZl3rttW3bNjvSOTD3OnXqVC3ANcsJKILACSgLqSH4xhtvHJdcckm1eyuvvHK8+uqrsffeexdSGwBAXdGoUaPo2bNnyZjACSiCwAmo8+6///7o2LFjFipNa88994zXXnsta5IJQHkZM2ZM9O3bNzvSOZCPNBu8qldeeSWGDRtWWD1AwyRwAur0LnTHHXdc9pRu5MiRJffmmWeeuOqqq+KWW26JBRZYoLAaAZhz33//fey6667Zkc6BfGy22WbRsmXLkrF+/foVVg/QMAmcgDrpv//9b9aD4KKLLqp2b4UVVoiXX345DjnkkGw3FgAA/if1s9xuu+1KxiyrA2qbwAmoUyorK+Paa6+NddZZJ956661q99NT8LQ73VprrVVIfQAA5bhb3TPPPBM//PBDYfUADY/ACagz0pugFCgdfPDB1Xp5pCV0l19+edxxxx2x4IILFlYjAEA56NatW7aL7xQTJ06MBx98sNCagIZF4ATUCQMGDIg111wz7rrrrmr3Vltttawx+BFHHGEJHQDALJhvvvmiS5cuJWOW1QG1SeAEFGrChAlx+umnZ80thwwZUu1+CpnsQgcAMPfL6vr3729HSKDWCJyAwgwcODA6d+4cZ555ZkyePLnk3sILLxz33Xdftoxu3nnnLaxGAIBy1aNHj2jcuPHU67Fjx8ajjz5aaE1AwyFwAmpdCpcuvPDCWHvttbMG4NPaYost4p133omePXsWUh8AtSN9EF5yySWzo+qHYiAfiyyySGyyySYlY5bVAbVF4ATUqs8//zwLlI4//vgYN25cyb0mTZrEOeecE4899lj24QOA+q1NmzYxdOjQ7EjnQM0vq3vggQeylgYANU3gBNSKysrKuO6667JeTM8++2y1+6uuumq89NJLcfLJJ3vKDQCQkx122KHkeuTIkdN9LwaQN4ETUOOGDx8e22+/fRx00EHx008/ldxLu84de+yx2dK6ddddt7AaAQDqo3bt2sV6661XMmZZHVAbBE5Ajc5quv7666N9+/bx4IMPVru/9NJLx1NPPZX1c9IYHKDhSTMtjjvuuOxI50DtLatL79MAapLACaixXk3dunWLAw44YLofItJ4agy+2WabFVIfAMVLs14vuuii7Jh2BiyQn2k3YhkyZEi89dZbhdUDNAwCJyD3Heguu+yyWH311bPm39P6zW9+E/fff3/Wz2nBBRcspEYAgIYk9cpcfvnlS8b69etXWD1AwyBwAnLz4YcfZlvv/u53v4uff/652v0999wz3nvvvejRo0ch9QEANESpZ+a0s5wETkBNEzgBc238+PFxzjnnxJprrhkvvPBCtftLLrlkNqvp1ltvjUUXXbSQGgEAGrK0gUtVaUndF198UVg9QP0ncALmStpWt2PHjnHKKafEuHHjqt0/+OCD4/333zerCQCgQBtuuGEsvPDCJWPpgSBATRE4AXNkxIgR0bt376zp98CBA6vdX2655eLJJ5+Mq6++Olq2bFlIjQAA/J8mTZpE9+7dS8YETkBNEjgBs90UPIVIK6+8ctx4443V7jdq1Cjb3vrdd9+NLbbYopAaAQCobto+Ts8880yMGjWqsHqA+q1J0QUA5ePtt9+Oww8/PF566aXp3l977bXjiiuuiN/+9re1XhsA5WfeeeeNXr16TT0HalaXLl2iWbNmWf/NZMKECdG/f//Ybbfdii4NqIfMcAJm6vvvv892nltnnXWmGzYtsMAC8c9//jNeffVVYRMAs2yRRRaJvn37Zkc6B2pWes+25ZZblozZrQ6oKQInYIYmTpwYl19+eay44opx2WWXxaRJk6q9Jj0R++9//5sFUo0bNy6kTgAA5my3uocffjib6QSQN4ETMF1PPPFErLXWWnHUUUdlM5ymtcIKK8Rjjz0Wd9xxRyyxxBKF1AgAwOyZdufg1MPpueeeK6weoP4SOAElPv7446yh5NZbbx3vv/9+tfvNmzePP//5z1lT8PQaAJhT33zzTXTu3Dk70jlQ85ZccslYd911S8YsqwNqgsAJyKRZTCeeeGK0b99+hlvk7rLLLvHBBx/EX/7ylyx4AoC5kRoXv/zyy9kxpYkxUPu71aX3fpWVlYXVA9RPAido4MaOHRt///vfY/nll49//OMf013Dn5bWPfvss9GnT59YZpllCqkTAICa6eM0ePDgeOeddwqrB6ifBE7QgBuC//vf/84agv/hD3+IkSNHVntN69at4+qrr47XX389Ntlkk0LqBAAgXx06dKj2ENGyOiBvAidoYNJ06TRtes0114wDDzwwhg0bVu01TZo0ieOPPz4++uijOPjgg+0+BwBQj1RUVFSb5TSjlgoAc0rgBA0oaHr66adj4403ztbtDxw4cLqv23XXXbN7aXldy5Yta71OAABqv4/TG2+8EUOHDi2sHqD+EThBAwmaNttss9hiiy3ihRdemO7r0r3XXnst7rzzzmyZHQAA9Vd6CNmqVauSsYceeqiweoD6R+AEDSRoeu6556b7utQQ/NFHH40nnnii2ha5AADUT02bNo1u3bqVjAmcgDw1yfW7AXUiaHrmmWfiL3/5ywxDpmTZZZeNs846K3bfffdo1Ej2DEDtS0u3L7jggqnnQO3abrvt4o477ph6nR5Aph2M55133kLrAuqHisr06RQKlNaKt2vXLjsfMmRItG3btuiSytLkyZPjgQceiPPPP3+Gy+aS9L/1KaecEvvvv3/MM888tVojAAB1x3fffReLLbZY9j6y6iynbbfdttC6gPrBtAYoc+PGjYvrrrsu2rdvHzvssMMMw6YUNF155ZXZznOHHXaYsAkAoIFbZJFFonPnziVjDz74YGH1APWLJXVQpkaOHJkFSJdcckl89dVXM3xdCppOPfXU6N27t5AJAIBqy+qqPrBMM5zSIpiKiopC6wLKnxlOUGY+/fTTOP7447Mg6Y9//OMMw6alllpq6oymQw89VNgEQJ1cVp8+1KbDduxQXOBU1RdffBHvvfdeYfUA9YcZTlAG0rr6tJPcZZddFo888kj21GlGOnToECeddFLstttu2e4jAAAwI6uttlosvfTSMXjw4JJldek9JcDcMMMJ6rDvv/8+271npZVWypo3PvzwwzMMm7bYYovo379/vP3227H33nsLmwAAmKk0w7B79+4lY/o4AXkQOEEdkwKl1157LQ466KBsx74TTjghPvnkk+m+tlGjRrHrrrtmr3/yySeja9eu1tsDADBXy+pefvnl+PbbbwurB6gfLKmDOiL1Yrrlllvi+uuvj4EDB/7qa1u2bBn7779/HHXUUbH88svXWo0AANQ/m2++ebRo0SLGjBkztZ1DmjmfZs0DzCkznKBA48ePj3vuuSd69OiRzWY68cQTfzVsWmONNeKqq66KYcOGxUUXXSRsAgBgrjVv3jy22mqrkjHL6oC5ZYYTFLBkLk1Tvv322+O2226L77777ldf36RJk+jVq1cceeSRseGGG1oyBwBAjSyru//++6depxlOEyZM0BcUmGMCJ6ilkOk///lP3HnnndmRtpudmWWXXTZbNpd6ObVp06ZW6gQAoGFKG9RUNWrUqHjxxRdj0003LawmoLwJnKCGpLXvr7zySvTr1y/uvvvu+Pjjj2f6NWnt/C677JIFTRtvvHHWFBwA6qvWrVtnH2innAPFWXLJJaNjx47x5ptvliyrEzgBc0rgBDn65Zdfst3iUsj0wAMPZI3AZ0UKl3r37p2FTQsssECN1wkAdcE888wTnTt3LroMoMqyumkDp/PPP7/QmoDyVVGZ1vpAgYYOHRrt2rXLzocMGZI1zy4X6cfno48+ikcffTQ7nn766am7e8zMyiuvHLvvvnu2+8cKK6xQ47UCAJSLc889N3sYt/jiixddSoPy6quvxvrrr18ylmbp26gGmBMCJwpXboHTiBEj4rnnnosnnngiC5k+++yzWf7a1JcphUy77bZbtuOcBuAANGTjxo3Lehwma6+9djbjCZL0fvD777+Pww8/PNvFV/BUey0hUu/Qb775ZurYJZdcEr///e8LrQsoTwInClfXA6fhw4dnAdOzzz6bHQMHDpytr1911VWjZ8+eseOOO8Z6660nZAKAMnkPQHHSfwvDhg3Lzuedd17BUy1KvURvuOGGqddbb711PPbYY4XWBJQnPZygirQcLj1pTc2+05Ti9OfgwYNn63ukQGmDDTbIQqZ0rLTSSjVWLwBAfTd27Ni48MIL44orrhA81VIfp6qB0zPPPBM//vijPqPAbBM40SCliX1ff/11vPPOO9nx9ttvZ3++//77MWnSpNn+fulNT5cuXaJr167ZUyA77QAA5EvwVDvSe9mmTZvGhAkTsuv05+OPPx477bRT0aUBZUbgRL3vDfHpp5/GoEGDSo4PPvgg68U0p+abb75sFtNWW22VhUz6MQEA1A7BU81acMEFY5NNNsl2Xp7ioYceEjgBs03gRFkaP358fPvtt1lDwxQcpeOrr77K+j988cUXU/9Ms5jy+sW70UYbxaabbpodqbFpevIDAEAxBE81u6xu2sApNRRv1KhRoXUB5UXTcArVp0+frAnhddddl12nHdzSDjUTJ07MjvRGIq0Z/+mnn7I/pxyjR4+usZrSL9IOHTrEb3/722xb2PRn+/bto3HjxjX2zwSAhkjTcGalafis0lw8Px9//HGsuOKKJWOpv2naAAeg1mc4pXAgzTCB2XHffffF7bffPvX6jjvuqNV/fvPmzWOVVVbJAqW0m1w6UtjUokWLajvVAQD5qvr71e9aqpqTnppTZjz961//in322ScOO+ywWGyxxWqkvvouvUdebrnlstYUU9x2223Rpk2bQusCal4K7Js0aVK3ZjhVfUIFAAAAQHnJc8axRbgAAAAA5Cq3GU6W1DEn+vXrl22zmv6c0sOpZcuWWb+k1JQ7HfPPP3+2K1w6ppy3atUqFllkkexPvZUAoDylZXSpV+KU/jCW6zBF6hU0t58t0rIwS+vm3IQJE2KdddaJH374Ibu+9957Y9111y26LKAhLqmDOaVhKAA0TN4DkGfT8Ck0D8/PZ599lvVySvyMAoU1DQcAACiKoCl/abUBwJwSOAEAAGVL0ARQNwmcAACAsiNoAqjbBE4AAEDZEDQBlAeBEwAAUOcJmgDKi8AJAACoswRNAOVJ4AQAANQ5giaA8iZwAgCgEG3bto3Kysqiy6AOOuqoo6J3796CpoL5GQXmRkWlv0Eo2NChQ6Ndu3bZ+ZAhQ7JfbAAAAED5alR0AQAAAADULwInAAAAAHIlcAIAAAAgVwInAAAAAHIlcAIAAAAgVwInAAAAAHIlcAIAAAAgVwInAAAAAHIlcAIAAAAgVwInAAAAAHIlcAIAAAAgVwInAAAAAHIlcAIAAAAgVwInAAAAZmrHHXeMioqKaNSoUXz55Ze/+tr//Oc/cfLJJ8e6664bbdq0iXnmmSeWWGKJWHvtteOAAw6Im2++Ob766qtaqx2ofRWVlZWVBfxzYaqhQ4dGu3btsvMhQ4ZE27Ztiy4JAACoYty4cbHIIovEzz//nIVIr7322nRf980338Rxxx0Xt95660y/55FHHhmXXXZZDVQL1AVNii4AAACAuu3JJ5/MwqZk++23n+5rvvjii9hss83is88+mzq28sorR4cOHbKwasyYMfHJJ5/EW2+9lZ0D9ZvACQAAgF/1wAMPTD3v0aNHtfujRo2KzTfffGrYlM4vvvjiWGONNaq9dvz48fHUU0/Fjz/+WMNVA0USOAEAADBLgdNSSy0Va621VrX7J5xwQnz66afZ+W677ZYtqWvcuPF0v1ezZs2iW7duNVwxUDRNwwEAAPjVBuDDhg3Lzrfbbrtq99MSuWuvvTY7T71Zr7nmmhmGTUDDIXCqRwYPHhz//Oc/Y5tttomVVlopWrZsGfPOO28ss8wyseGGG8bpp58+w+Z+AAC1+eH1/PPPj169esXqq68erVq1iiZNmsSCCy4Yq666ahx44IHx4osvFl0mlI3vv/8+2zku7SA3N8fll18+0+V00+vfdOWVV5Y0Al9ggQVq6N8UKCd2qasHvv322/jLX/4SV111VUycOHGmr+/atWv84x//yN7g1QV2qQOAhmO99daL119/fZZee9RRR2UP09IHYWDGHn744ejevXsuYXDHjh2rja+zzjrZvfnnnz/77DHPPPNMvTdp0qRYeOGFY/To0dn1Rx99FCussMJc1wKUPz2cytzAgQOz9c8pqJkiPSHs1KlTLL300tkvgy+//DJ7Sjjll8Cjjz4azzzzTLaueueddy6wegCgIRk5cuTUsKlFixax2mqrxXLLLZfNyk47Vn311VfxwgsvxNixY7PXpO3Sl1122WyLdWDGmjZtms0sSu/777333mws7Qq3++67T/f1aQlc+llL0qzCLbbYIpshNb0G32kpXQqbpjy4rho2Je+9997UzxnpZ3n55ZfPHoLffPPNccstt8T7778fP/zwQyy66KLZ908zpA444IBq3weofwROZR42bbTRRtlf4FN+0aRmfccff3z2C6aqcePGxZ133pndHzFiRHa96667xk033RR77bVXQf8GAEBDW/6f3qfsuOOO8dvf/jZ77zKttGtVWm535plnZtfnnXdeHHvssWY5wa/Yeuuts+PGG2+cGjillhoptJ2eFE5NCZz23HPPOO2002b4vWe2nK5qy460aiGtXkjLZV999dWS16UwLB39+/ePc889N+66665sxiNQf+nhVKZ++eWXbPeHKWFTekr4+OOPx9lnn10tbErSE4R999033n777VhxxRWzscmTJ8ehhx4agwYNqvX6AYCGZ80118yW9acPwtMLm5LU++WMM86IDTbYILv+5ptvvFeBWfTOO++U/LzNSJrhNMX0ZjVNL3BKTcC33XbbaverrrRIUj/ZKWHTKqusEvvss0/07t071l577amv+eKLL2KzzTaLN954Y5b+vYDyJHAqUylYStNXp0hTVjfddNOZfl2bNm2yYGpKI7+ff/45Dj744BqtFQBgdi222GJTz1PPGGDm0sPlmQVJ6aFz1WDq1wKn9Fnhqaeeys47d+6cLYub3lLZKdLnk7SELj0M79OnT3zwwQfZiorrr78+C5fS95ryPdIy2vQAffz48XP4bwvUdZbUlaH0l3PVHSR22GGH2GmnnWb561Nvp7/+9a9T+yE899xz2VOINLW9aOkppqbhAFC/pSbD6QPvm2++mfWHGTVqVDZ7u6r0/mSK9OEVmLl33313pkHSxx9/HD/99NPUnktpR+sZSQ+qp/xs9ujRY4ah1LRS76a0dHZam2++edx///1ZW5AUfH3yySdZX9n9999/Fv7tgHIjcCpDffv2zbY+nWJOGmmmWU2nn3761F82V1xxRZ0InNKWqldffXXRZQAANSDNhEi9W1KfmdQgfFb92gdi4P+kn6n08HZKSDujneKqLqfr0KHDr37PmfVvSpo3b15ynWZCTS9sqno/PSxPPZyS1GdW4AT1kyV1Zejpp58uacy38cYbz/b3SFua9uzZc+p12rWuKFN+MU5ZGjg7b0ABgPJ5/7LyyitnTcBn53f94osvHgsttFCN1gb1QdVlcquvvnq269z0pJmFs9LnKc1Aeuihh7LzFF6lfkwz+lxR1a+FTdN7TdpNG6ifBE5l6Pnnn596vv7668/x96n6tZ9//nk2pb0IaXbVFGnKbtqZBgCoP9JuWKnZ8JSHTEsuuWSccsop8dhjj8Vnn32W7UyXltlVVlZmR9XWAR07diywcqhf/Ztmp2F4arnx9ddf/+rspmTaDYvat28/01pXXXXVqefp5z8dQP1jSV2Zbilc9enFnJr2a1PolN4A1qb0hDPNapo2gDrxxBOzJ5oAQHmbOHFiHHDAAVP7wOy3335x1VVXZTvozkjV/k0CJ5g1s9oIfFYDp9RraYpfC5ymnfk07Yyn6ZmygdEUKXCadgwof2Y4lZnRo0dnb9ymmJsp5tN+bdW+ULXl73//e4wbN65kbOzYsWY5AUA9kXalGjRoUHa+4oorxrXXXvurYVMKplKj4ikETjD7gdOMlsqlh71TlrSmJXe/1sNpSv+m9Jlhww03nOWH2FN6xP6aaWc0peblQP0jcCoz0/7lPN98883x95r26UMKs2pT+mVXdTldVWlcLycAqF+tANIuV02a/PoE+7RjVdWHYAInmLkJEybEBx98MNOZS1VnNy233HIz/CyRlrq+99572XlaDvtrP7fLLrtsdkwxcODAmdZbtdaFF154rj7TAHWXwKnMTDvVdHrbkM6qaZ8+LLjgglHbs5um3QJ5CrOcAKB+mNIDZnq7WU3ru+++i9NOO61k1kP6UAzMPMBJodOUTYVatWo108Dp1xqGV92dLgXFM5N2nZvivvvum+nrq75mk002menrgfIkcCozKRSq+oRhbpbB/fDDDyXX6elCXZjdNIVZTgBQ/qrOqE5NiH/tQVjauarq7/611lorKioqarxGaCj9m95///2p57OynK5p06bRrVu3mf7zDz/88Oy1U3adq9r/aVrp74F77rln6nXv3r1n+v2B8iRwKkNLL7301PMpU13nxLRfu8wyy0RdmN00hVlOAFD+OnfuPPX8iSeemO4Dp/QBdYMNNogBAwbEvPPOO3XccjrIr3/TlE2CppjRBj2pzcazzz47dfbRrPRXWn755eOII46Yer3nnnuWhEpTpO+73XbbZbtSJp06dfrVhuRAeRM4laGqTfteeeWVOf4+Vb82hU21tUPdrMxumsIsJwAobz179owVVlhh6nX6UJpmVuy7776xzz77ZA2H03ubd999N/bYY4/Yaqutpr5W4ASz5u23356lGU7pge4UTz75ZHY97QY+/fv3n7o8b3bCoPPOOy823njjqW0/dt5552jfvn22M2XaqXLdddeNzTbbLEaMGJG9pk2bNtGnTx+zGKEeEziVoc0333zq+dChQ0u2Dp5Vadp6v379pvs968LspinMcgKA8paW2dx9992x2GKLlcyyvvnmm+OWW27Jlvg0a9Ys/vKXv8RNN91U0kxY4AT5Lqmr2hOtb9++0aJFi9htt91KXlN1OdzsBE5p98m0FC8Fx1Okn+f0c3399dfHG2+8MXV8/fXXzx5+p35TQP1VUVlZWVl0Ecye9MQg/eU8pQdTenI4K835qrroooviuOOOm3qd/sL/7W9/GzUtzVZKu1jMauCUpKn1n3766Qyn/QIAdd/w4cPj3HPPzT6QDhs2LOtLmdoEpB2w0mynNAsqPWhKPZ8mT56cfXhND8hmtqsdNHTffvtttG7dempj/vRz07hx4+m+9uOPP44DDzxwaj+1tm3bxplnnhm77757dp2WuqVwOPWJTbMP08zDOZEeiKegKe1SmX7e0/f9zW9+ky2h23XXXWOHHXYwswkaAIFTmUo7uPztb3+bep3WSKdGm7Ni8ODB2S+QKbvUpbXZU9Zp17QUcqWwa06+7oILLqiRmgAAgP/rsZSWvSWnnHJKyecNgNllSV2ZSr8A0proKfbee+9ZWlqXZhh16dJlatg033zzxTXXXFOjtc5J76Zp6eUEAAA1a8rudEmPHj0KrQUofwKnMpXWW995551Td40YM2ZM1mTz1FNPje+++67a68ePH59Na027VgwaNCgba9SoUVx11VWx0kor1bneTdPSywkAAGoncErL31KfJYC5YUldmUtNN7fZZpusefgUqddB2oI49UVITThTz4S03fCoUaOmvib1RUjNOnfZZZdaqXNOejdNSy8nAAAAKA8Cp3rgm2++iT//+c9x7bXXxsSJE2f6+rSk7h//+Ee2JXFtmdPeTdP7Pno5AQAAQN0mcKpHPv/882y3uv79+2c7UKQgasKECdmuFWkHii222CLb0W699dar1brymN00hVlOAAAAUPcJnKhxaQvkyy67bIb30zapUxqCpyBpRtu4TnHUUUfFySefnHudAAAAQD4EThQu9Z9q165ddj5kyJBsNhYAAABQvuxSBwAAAECuBE4AAAAA5ErgBAAAAECuBE4AAAAA5ErgBAAAAECuBE4AAAAA5ErgBAAAAECuBE4AAAAA5ErgBAAAAECuBE4AAAAA5ErgBAAAAECuBE4AAAAA5ErgBAAAAECuBE4AAAAA5ErgBAAAAECuBE4AAAAA5ErgBAAAAECuBE4AAAAAZerTTz+NBRdcMCoqKrLjvPPOm+nXHHXUUVNf365du/jhhx9yr0vgBAAAAFCmlltuubj88sunXv/pT3+KN954Y4avf+ihh6a+vlGjRnHzzTfHQgstlHtdAicAAACAMrbPPvvEHnvskZ1PmDAh9txzz/j555+rve6rr76K/ffff+r1SSedFJtttlmN1CRwAgAAAChzV1xxRSy99NLZ+aBBg+KYY44puV9ZWRm9e/eOESNGZNfrrrtunHHGGTVWj8AJAAAAoMy1bNkybrnllmjcuHF2fe2118a999479f7FF18cjz76aHY+33zzxa233hpNmzatsXoETgAAAAD1wEYbbRSnnnrq1OuDDjoohg0bFm+//Xb88Y9/LAmfVlpppRqtpaIyzamCAg0dOjTrip8MGTIk2rZtW3RJAAAAUJYmTZoUm2yySbz44ovZ9eabbx5ff/11DBw4MLveaaed4u67767xOgROFE7gBAAAAPn57LPPYq211orRo0eXjC+55JLxzjvvxMILLxw1zZI6AAAAgHpk2WWXjX/9618lYxUVFXHTTTfVStiUCJwAAAAA6pnFFlus5LpNmzax/vrr19o/X+AEAAAAUI98++23sd9++5WMffnll3HMMcfUWg0CJwAAAIB65KCDDorhw4dn5yussEI0btw4O7/22mvjvvvuq5UaBE4AAAAA9cRVV10V/fr1y87nnXfeeOCBB+K0004rCaPSbKeaJnACAAAAqAc+/PDDOO6446ZeX3DBBbHKKqvEn/70p+jcuXM29t1338W+++4blZWVNVqLwAkAAACgzI0fPz723HPPGDNmTHbdo0ePOPzww7PztKTulltuiQUWWCC7fvLJJ7MwqiYJnAAAAADK3GmnnRb/+c9/svPFF188rrvuupL7yy23XFx22WVTr0899dR46623aqwegRMAAABAGXvqqaemzliqqKiI66+/Plq3bl3tdWkp3W677VYyI2rs2LE1UpPACQAAAKBMff/991mQNHny5Oz6d7/7XXTr1m2Gr7/yyitjqaWWys4/+OCDOP7442ukLoETAAAAQJk65JBDYtiwYdn56quvHuedd96vvr5Vq1Zx8803R6NG/xcJXXHFFdlOdnmrqKzptuQwE0OHDo127dpl50OGDIm2bdsWXRIAAAAwF8xwAgAAACBXAicAAAAAciVwAgAAACBXAicAAAAAciVwAgAAACBXAicAAAAAciVwAgAAACBXAicAAAAAciVwAgAAACBXAicAAAAAciVwAgAAACBXAicAAAAAciVwAgAAACBXAicAAAAAciVwAgAAACBXAicAAAAAciVwAgAAACBXAicAAAAAciVwAgAAACBXAicAAAAAciVwAgAAACBXAicAAAAAciVwAgAAACBXAicAAAAAciVwAgAAACBXFZWVlZX5fkuYPRMnToyvvvoqO1988cWjSZMmRZcEAAAAzAWBEwAAAAC5sqQOAAAAgFwJnAAAAADIlcAJAAAAgFwJnAAAAADIlcAJAAAAgFwJnAAAAADIlcAJAAAAgFwJnAAAAADIlcAJAAAAgFwJnAAAAADIlcAJAAAAgFwJnAAAAADIlcAJAAAAgFwJnAAAAADIlcAJAAAAgFwJnAAAAADIlcAJAAAAgMjT/wN/EHC9pCzpwwAAAABJRU5ErkJggg=="
+      },
+      "answer_latex": null,
+      "answer_explanation": null,
+      "answer_status": "pending",
+      "approved": false,
+      "sub_questions": [
+        {
+          "label": "a",
+          "prompt_latex": "Show that $a$ satisfies the equation $a = \\frac{1}{3}\\tan^{-1}(\\frac{2}{3a})$.",
+          "marks": 3.0,
+          "diagram": null
+        },
+        {
+          "label": "b",
+          "prompt_latex": "Use an iterative formula based on the equation in (a) to determine $a$ correct to 2 decimal places. Give the result of each iteration to 4 decimal places.",
+          "marks": 3.0,
+          "diagram": null
+        }
+      ]
+    },
+    {
+      "id": "63725adb895b4838a200d72ac8898384",
+      "question_number": "6",
+      "prompt_latex": "Express $3\\cos x + 2\\cos(x \u2013 60^\\circ)$ in the form $R\\cos(x \u2013 \\alpha)$, where $R > 0$ and $0^\\circ < \\alpha < 90^\\circ$. State the exact value of $R$ and give $\\alpha$ correct to 2 decimal places.\nHence solve the equation\n\\[ 3\\cos 2\\theta + 2\\cos(2\\theta \u2013 60^\\circ) = 2.5 \\]\nfor $0^\\circ < \\theta < 180^\\circ$.",
+      "marks": null,
+      "diagram": null,
+      "answer_latex": null,
+      "answer_explanation": null,
+      "answer_status": "pending",
+      "approved": false,
+      "sub_questions": [
+        {
+          "label": "a",
+          "prompt_latex": "Express $3\\cos x + 2\\cos(x \u2013 60^\\circ)$ in the form $R\\cos(x \u2013 \\alpha)$, where $R > 0$ and $0^\\circ < \\alpha < 90^\\circ$. State the exact value of $R$ and give $\\alpha$ correct to 2 decimal places.",
+          "marks": 4.0,
+          "diagram": null
+        },
+        {
+          "label": "b",
+          "prompt_latex": "Hence solve the equation\n\\[ 3\\cos 2\\theta + 2\\cos(2\\theta \u2013 60^\\circ) = 2.5 \\]\nfor $0^\\circ < \\theta < 180^\\circ$.",
+          "marks": 4.0,
+          "diagram": null
+        }
+      ]
+    },
+    {
+      "id": "79c4d093a55043d8a0826df0c1aac173",
+      "question_number": "7",
+      "prompt_latex": "Use the substitution $u = \\cos x$ to show that\n\\[ \\int_{0}^{\\frac{1}{2}\\pi} \\sin 2x e^{2\\cos x} dx = \\int_{0}^{1} 2ue^{2u} du. \\]\nHence find the exact value of $\\int_{0}^{\\frac{1}{2}\\pi} \\sin 2x e^{2\\cos x} dx$.",
+      "marks": null,
+      "diagram": null,
+      "answer_latex": null,
+      "answer_explanation": null,
+      "answer_status": "pending",
+      "approved": false,
+      "sub_questions": [
+        {
+          "label": "a",
+          "prompt_latex": "Use the substitution $u = \\cos x$ to show that\n\\[ \\int_{0}^{\\frac{1}{2}\\pi} \\sin 2x e^{2\\cos x} dx = \\int_{0}^{1} 2ue^{2u} du. \\]",
+          "marks": 4.0,
+          "diagram": null
+        },
+        {
+          "label": "b",
+          "prompt_latex": "Hence find the exact value of $\\int_{0}^{\\frac{1}{2}\\pi} \\sin 2x e^{2\\cos x} dx$.",
+          "marks": 4.0,
+          "diagram": null
+        }
+      ]
+    },
+    {
+      "id": "de3acd42f89540639843aa6658e16bea",
+      "question_number": "8",
+      "prompt_latex": "The variables $x$ and $y$ satisfy the differential equation\n\\[ \\frac{dy}{dx} = \\frac{y^2 + 4}{x(y + 4)} \\]\nfor $x > 0$. It is given that $x = 4$ when $y = 2\\sqrt{3}$.\nSolve the differential equation to obtain the value of $x$ when $y = 2$.",
+      "marks": 8.0,
+      "diagram": null,
+      "answer_latex": null,
+      "answer_explanation": null,
+      "answer_status": "pending",
+      "approved": false,
+      "sub_questions": []
+    },
+    {
+      "id": "5756243338564f229397cb1151831dd6",
+      "question_number": "9",
+      "prompt_latex": "The lines $l$ and $m$ have equations\n\\[ l: \\mathbf{r} = a\\mathbf{i} + 3\\mathbf{j} + b\\mathbf{k} + \\lambda(c\\mathbf{i} \u2013 2\\mathbf{j} + 4\\mathbf{k}), \\]\n\\[ m: \\mathbf{r} = \\mathbf{i} + 2\\mathbf{j} + 3\\mathbf{k} + \\mu(2\\mathbf{i} \u2013 3\\mathbf{j} + \\mathbf{k}). \\]\nRelative to the origin $O$, the position vector of the point $P$ is $4\\mathbf{i} + 7\\mathbf{j} \u2013 2\\mathbf{k}$.",
+      "marks": null,
+      "diagram": null,
+      "answer_latex": null,
+      "answer_explanation": null,
+      "answer_status": "pending",
+      "approved": false,
+      "sub_questions": [
+        {
+          "label": "a",
+          "prompt_latex": "Given that $l$ is perpendicular to $m$ and that $P$ lies on $l$, find the values of the constants $a$, $b$ and $c$.",
+          "marks": 4.0,
+          "diagram": null
+        },
+        {
+          "label": "b",
+          "prompt_latex": "The perpendicular from $P$ meets line $m$ at $Q$. The point $R$ lies on $PQ$ extended, with $PQ : QR = 2 : 3$.\nFind the position vector of $R$.",
+          "marks": 6.0,
+          "diagram": null
+        }
+      ]
+    },
+    {
+      "id": "9316b285c23046e99a52964c35506d70",
+      "question_number": "10",
+      "prompt_latex": "Let $f(x) = \\frac{21 - 8x - 2x^2}{(1 + 2x)(3 - x)^2}$.",
+      "marks": null,
+      "diagram": null,
+      "answer_latex": null,
+      "answer_explanation": null,
+      "answer_status": "pending",
+      "approved": false,
+      "sub_questions": [
+        {
+          "label": "a",
+          "prompt_latex": "Express $f(x)$ in partial fractions.",
+          "marks": 5.0,
+          "diagram": null
+        },
+        {
+          "label": "b",
+          "prompt_latex": "Hence obtain the expansion of $f(x)$ in ascending powers of $x$, up to and including the term in $x^2$.",
+          "marks": 5.0,
+          "diagram": null
+        }
+      ]
+    },
+    {
+      "id": "097e3ae01eb848c69e6e4ae2e04fa2b2",
+      "question_number": "11",
+      "prompt_latex": "The complex number $z$ is defined by $z = \\frac{5a - 2i}{3 + ai}$, where $a$ is an integer. It is given that $\\arg z = -\\frac{1}{4}\\pi$.",
+      "marks": null,
+      "diagram": null,
+      "answer_latex": null,
+      "answer_explanation": null,
+      "answer_status": "pending",
+      "approved": false,
+      "sub_questions": [
+        {
+          "label": "a",
+          "prompt_latex": "Find the value of $a$ and hence express $z$ in the form $x + iy$, where $x$ and $y$ are real.",
+          "marks": 6.0,
+          "diagram": null
+        },
+        {
+          "label": "b",
+          "prompt_latex": "Express $z^3$ in the form $re^{i\\theta}$, where $r > 0$ and $-\\pi < \\theta \\le \\pi$. Give the simplified exact values of $r$ and $\\theta$.",
+          "marks": 3.0,
+          "diagram": null
+        }
+      ]
+    }
+  ],
+  "marking_schemes": [
+    {
+      "question_number": "1",
+      "total_marks": 4.0,
+      "steps": [
+        {
+          "label": "M1*",
+          "description": "Use exponentials or law for the logarithm of a product, quotient or power",
+          "marks": 1.0,
+          "guidance": "Need e.g. $\\ln\\left(\\frac{x+5}{x}\\right) = 5$ or $\\ln(x+5) = \\ln(e^5) + \\ln x$ or $\\ln(x+5) = \\ln(e^5 x)$ or $x+5 = e^5 e^{\\ln x}$ or $x+5 = e^5 x$ and others."
+        },
+        {
+          "label": "DM1",
+          "description": "Correctly remove logarithms",
+          "marks": 1.0,
+          "guidance": null
+        },
+        {
+          "label": "A1",
+          "description": "Obtain a correct equation in $x$",
+          "marks": 1.0,
+          "guidance": "e.g. $\\frac{x+5}{x} = e^5$ (or $148.4...$) or $x+5 = xe^5$."
+        },
+        {
+          "label": "A1",
+          "description": "Obtain $0.034$",
+          "marks": 1.0,
+          "guidance": "CAO Final answer must be 3d.p."
+        }
+      ],
+      "examiner_notes": null
+    },
+    {
+      "question_number": "2",
+      "total_marks": 3.0,
+      "steps": [
+        {
+          "label": "M1",
+          "description": "Divide to obtain quotient $2x^2 \\pm 2x \\pm k$ ($k \\ne 0$)",
+          "marks": 1.0,
+          "guidance": "Obtain result in answer column, together with a linear polynomial or a constant as remainder.\nIf correct:\n$x^2+x+3 \\overline{) 2x^4 \\quad \\quad \\quad -27}$\n$\\quad \\quad \\quad 2x^4+2x^3+6x^2$\n$\\quad \\quad \\quad \\quad -2x^3-6x^2$\n$\\quad \\quad \\quad \\quad -2x^3-2x^2-6x$\n$\\quad \\quad \\quad \\quad \\quad \\quad 4x^2+6x-27$\n$\\quad \\quad \\quad \\quad \\quad \\quad 4x^2+4x+12$\n$\\quad \\quad \\quad \\quad \\quad \\quad \\quad \\quad 2x-39$"
+        },
+        {
+          "label": "A1",
+          "description": "Obtain [quotient] $2x^2 - 2x - 4$",
+          "marks": 1.0,
+          "guidance": "Allow unless quotient and remainder interchanged, then A0 A1."
+        },
+        {
+          "label": "A1",
+          "description": "Obtain [remainder] $10x - 15$",
+          "marks": 1.0,
+          "guidance": "Allow $(x^2+x+3)(2x^2-2x-4)+10x-15$."
+        }
+      ],
+      "examiner_notes": "Alternative Method for Question 2:\n- **M1**: Expand $(x^2+x+3)(Ax^2+Bx+C)+(Dx+E)$ and reach $A=2, B=\\pm 2, C=k$. Solve all 3 equations for $A, B$ and $C$, allow sign errors in establishing equations and in solving. If correct, $A=2, A+B=0, 3A+B+C=0, 3B+C+D=0, 3C+E=-27$. Obtain result in answer column, together with a linear polynomial or a constant as remainder.\n- **A1**: Obtain [quotient] $2x^2 - 2x - 4$. Allow unless quotient and remainder interchanged, then A0 A1.\n- **A1**: Obtain [remainder] $10x - 15$. Allow $(x^2+x+3)(2x^2-2x-4)+10x-15$."
+    },
+    {
+      "question_number": "3",
+      "total_marks": 4.0,
+      "steps": [
+        {
+          "label": "B1",
+          "description": "Show a circle with centre $3+i$",
+          "marks": 1.0,
+          "guidance": "Must be some evidence of scale on both axes or centre stated as $3+i$ or $(3, 1)$."
+        },
+        {
+          "label": "B1",
+          "description": "Show a circle with radius $3$ and centre not at the origin",
+          "marks": 1.0,
+          "guidance": "Must be some evidence that radius $=3$ or stated $r=3$"
+        },
+        {
+          "label": "B1",
+          "description": "Show the line $y=2$",
+          "marks": 1.0,
+          "guidance": "Line $y=2$ can be represented by $2$ or correct dashes."
+        },
+        {
+          "label": "B1",
+          "description": "Shade the correct region",
+          "marks": 1.0,
+          "guidance": "Line and circle must be correct.\nScales may be replaced by dashes on axes for all marks.\nCorrect figure, with no scale on either axis then allow 1/3 and the B1 for correct shaded region Max 2/4.\nIf B0 above for line but relatively correct position then B1 for correct shaded region Max 3/4.\nRe and Im axes interchanged but clearly labelled, allow SCB1 for centre and radius of circle correct and SCB1 for line and shading correct Max 2/4."
+        }
+      ],
+      "examiner_notes": null
+    },
+    {
+      "question_number": "4",
+      "total_marks": 5.0,
+      "steps": [
+        {
+          "label": "B1",
+          "description": "State $\\frac{dy}{d\\theta} = 1 - 2\\sin\\theta$",
+          "marks": 1.0,
+          "guidance": "Ignore left side throughout $dx/dt, dy/dt, dx, dy$ but must see $\\frac{dy}{dx}$ for final A1."
+        },
+        {
+          "label": "M1",
+          "description": "Use correct quotient rule, or product rule if rewrite $x$ as $\\cos\\theta(2-\\sin\\theta)^{-1}$",
+          "marks": 1.0,
+          "guidance": "Incorrect formula seen M0 A0 otherwise BOD."
+        },
+        {
+          "label": "A1",
+          "description": "Obtain $\\frac{dx}{d\\theta} = \\frac{-(2-\\sin\\theta)\\sin\\theta + \\cos^2\\theta}{(2-\\sin\\theta)^2}$ o.e.",
+          "marks": 1.0,
+          "guidance": "$- \\sin\\theta(2-\\sin\\theta)^{-1} - \\cos\\theta(2-\\sin\\theta)^{-2}(-\\cos\\theta)$ or equivalent."
+        },
+        {
+          "label": "M1",
+          "description": "Use $\\frac{dy}{dx} = \\frac{dy}{d\\theta} \\div \\frac{dx}{d\\theta}$",
+          "marks": 1.0,
+          "guidance": "e.g. $\\frac{dy}{dx} = \\frac{1-2\\sin\\theta}{(2-\\sin\\theta)^{-2}(1-2\\sin\\theta)}$\nAllow M1 even if errors in both derivatives."
+        },
+        {
+          "label": "A1",
+          "description": "Obtain $\\frac{dy}{dx} = (2-\\sin\\theta)^2$.",
+          "marks": 1.0,
+          "guidance": "AG - must see working in above cell to gain final A1.\nAllow $\\cos^2\\theta + \\sin^2\\theta = 1$ to be implied.\n$x$ instead of $\\theta$ or missing $\\theta$ more than twice on right side then A0 final mark."
+        }
+      ],
+      "examiner_notes": null
+    },
+    {
+      "question_number": "5",
+      "total_marks": 3.0,
+      "steps": [
+        {
+          "label": "M1",
+          "description": "Use correct product rule",
+          "marks": 1.0,
+          "guidance": "$\\frac{d}{dx}(x^2 \\cos(3x)) + x^2 \\frac{d}{dx}(\\cos 3x)$."
+        },
+        {
+          "label": "A1",
+          "description": "Obtain correct derivative in any form",
+          "marks": 1.0,
+          "guidance": "e.g. $2x \\cos 3x - 3x^2 \\sin 3x$."
+        },
+        {
+          "label": "A1",
+          "description": "Equate derivative to zero and obtain $a = \\frac{1}{3} \\tan^{-1}\\left(\\frac{2}{3a}\\right)$",
+          "marks": 1.0,
+          "guidance": "AG Condone $a = \\frac{1}{3} \\tan^{-1}\\left(\\frac{2}{3a}\\right)$.\nMust at least reach expression $2x = 3x^2 \\tan(3x)$ or better before final answer to gain A1.\nFinal answer must be in terms of $a$. Can work with $x$ and switch to $a$ at very end.\nLook for $\\frac{2}{3}$ or $-\\frac{2}{3}$ in working not immediately corrected or as penultimate line A0."
+        }
+      ],
+      "examiner_notes": null
+    },
+    {
+      "question_number": "5",
+      "total_marks": 3.0,
+      "steps": [
+        {
+          "label": "M1",
+          "description": "Use the iterative process $a_{n+1} = \\frac{1}{3} \\tan^{-1}\\left(\\frac{2}{3a_n}\\right)$ correctly at least twice during successive iterations in the numerous iterations",
+          "marks": 1.0,
+          "guidance": "Degrees 0/3."
+        },
+        {
+          "label": "A1",
+          "description": "Obtain final answer $0.36$",
+          "marks": 1.0,
+          "guidance": "Must be 2d.p."
+        },
+        {
+          "label": "A1",
+          "description": "Show sufficient iterations to 4 or more d.p. to justify $0.36$ to 2 d.p. or show there is a sign change in the interval $(0.355, 0.365)$",
+          "marks": 1.0,
+          "guidance": "Allow small errors in 4th d.p.\nAllow errors at start if self corrects later.\n$0.5 \\quad 0.4 \\quad 0.3 \\quad 0.2 \\quad 0.1 \\quad \\pi/6 \\quad \\pi/12$\n$0.3091 \\quad 0.3435 \\quad 0.3826 \\quad 0.4264 \\quad 0.4740 \\quad 0.3017 \\quad 0.3989$\n$0.3789 \\quad 0.3650 \\quad 0.3499 \\quad 0.3339 \\quad 0.3176 \\quad 0.3820 \\quad 0.3439$\n$0.3513 \\quad 0.3566 \\quad 0.3625 \\quad 0.3688 \\quad 0.3754 \\quad 0.3502 \\quad 0.3649$\n$0.3619 \\quad 0.3599 \\quad 0.3576 \\quad 0.3552 \\quad 0.3526 \\quad 0.3624 \\quad 0.3567$\n$0.3578 \\quad 0.3604 \\quad 0.3614 \\quad 0.3576$\n$0.3580$"
+        }
+      ],
+      "examiner_notes": null
+    },
+    {
+      "question_number": "6",
+      "total_marks": 4.0,
+      "steps": [
+        {
+          "label": "B1",
+          "description": "Expand $\\cos(x-60^{\\circ})$ correctly and evaluate $3\\cos x + 2\\cos(x-60^{\\circ})$ to obtain $A\\cos x + B\\sin x$ or unsimplified coefficients",
+          "marks": 1.0,
+          "guidance": "Need to see $A\\cos x + B\\sin x$ with $A$ and $B$ correct.\n$A$ may be $4$ or $3+2\\cos 60$ and $B$ may be $\\sqrt{3}$ or $2\\sin 60$."
+        },
+        {
+          "label": "B1 FT",
+          "description": "State $R = \\sqrt{19}$ [$R\\cos\\alpha = 4, R\\sin\\alpha = \\sqrt{3}$]",
+          "marks": 1.0,
+          "guidance": "Follow through their $4$ and $\\sqrt{3}$.\nIf coefficients are $3$ and $2$ then B0.\n$R = \\sqrt{19}$ from $R = 4.36$ B0 but $4.36$ seen after $\\sqrt{19}$ ISW."
+        },
+        {
+          "label": "M1",
+          "description": "Use correct trig formulae for their expansion to find $\\alpha$",
+          "marks": 1.0,
+          "guidance": "If $\\sin\\alpha = \\sqrt{3}, \\cos\\alpha = 4$ seen then M0 A0.\nIf $\\tan\\alpha = 23.41^{\\circ}$ M0 A0 but can recover if $\\alpha = 23.41^{\\circ}$ seen later.\n$\\alpha = \\tan^{-1}\\frac{\\sqrt{3}}{2}$ M1 ($\\alpha = 33.69^{\\circ}$) but $\\alpha = \\tan^{-1}\\frac{\\sqrt{3}}{2}$ M0."
+        },
+        {
+          "label": "A1",
+          "description": "Obtain $\\alpha = 23.41^{\\circ}$",
+          "marks": 1.0,
+          "guidance": "Allow if $x$ instead of $\\alpha$."
+        }
+      ],
+      "examiner_notes": null
+    },
+    {
+      "question_number": "6",
+      "total_marks": 4.0,
+      "steps": [
+        {
+          "label": "B1 FT",
+          "description": "Obtain $\\cos^{-1}\\left(\\frac{2.5}{R}\\right)$",
+          "marks": 1.0,
+          "guidance": "SOI [$55.0^{\\circ}$].\nFollow through their $\\sqrt{19}$."
+        },
+        {
+          "label": "M1",
+          "description": "Use a correct method to find a value of $2\\theta$ (not $x$) in the interval. Allow sign error in moving $\\alpha$ to right side",
+          "marks": 1.0,
+          "guidance": "$2\\theta = \\cos^{-1}\\left(\\frac{2.5}{R}\\right) + 23.41^{\\circ}$ or $2\\theta = 360^{\\circ} - \\cos^{-1}\\left(\\frac{2.5}{R}\\right) + 23.41^{\\circ}$ with $R$ substituted."
+        },
+        {
+          "label": "A1",
+          "description": "Obtain one correct answer e.g. $39.2^{\\circ}$",
+          "marks": 1.0,
+          "guidance": "If working for M1 not seen then M1 implied by $39.2^{\\circ}$ or $164.2^{\\circ}$.\nMust be at least 1d.p."
+        },
+        {
+          "label": "A1",
+          "description": "Obtain second correct answer e.g. $164.2^{\\circ}$ and no others in the interval",
+          "marks": 1.0,
+          "guidance": "Must be at least 1d.p.\nIgnore answers outside the given interval."
+        }
+      ],
+      "examiner_notes": null
+    },
+    {
+      "question_number": "7",
+      "total_marks": 4.0,
+      "steps": [
+        {
+          "label": "B1",
+          "description": "State $\\frac{du}{dx} = -\\sin x$",
+          "marks": 1.0,
+          "guidance": "SOI"
+        },
+        {
+          "label": "M1",
+          "description": "Use double angle formula and substitute for $x$ and $dx$ throughout the integral",
+          "marks": 1.0,
+          "guidance": "All $x$'s must be removed, can be coefficient errors provided $2$ seen in working."
+        },
+        {
+          "label": "A1",
+          "description": "Obtain $\\pm \\int 2ue^{2u} du$",
+          "marks": 1.0,
+          "guidance": "Limits may be omitted, or left as $0$ and $\\pi$, during the change of variable stage."
+        },
+        {
+          "label": "A1",
+          "description": "Justify new limits and obtain $\\int_{-1}^{1} 2ue^{2u} du$ from correct working",
+          "marks": 1.0,
+          "guidance": "AG Must see $x=0, u=1$ and $x=\\pi, u=-1$.\nInequalities alone e.g. $0 \\le x \\le \\pi$ and $1 \\le u \\le -1$ or $-1 \\le u \\le 1$ for limits are insufficient A0.\nIf sign in expression and order of limits incorrect then A0.\nIf negative sign is present in the integrand then this can be removed and limits introduced in correct order in a single step."
+        }
+      ],
+      "examiner_notes": null
+    },
+    {
+      "question_number": "7",
+      "total_marks": 4.0,
+      "steps": [
+        {
+          "label": "M1*",
+          "description": "Commence integration and reach $aue^{2u} + b\\int e^{2u}du$, where $ab \\ne 0, b < 0$",
+          "marks": 1.0,
+          "guidance": "Condone $dx$."
+        },
+        {
+          "label": "A1",
+          "description": "Complete integration and obtain $ue^{2u} - \\frac{1}{2}e^{2u}$",
+          "marks": 1.0,
+          "guidance": "OE Allow $(2u-1)\\frac{1}{2}e^{2u}$."
+        },
+        {
+          "label": "DM1",
+          "description": "Use correct limits correctly in $cue^{2u} + de^{2u}$ having integrated twice or in $c\\cos x e^{2\\cos x} + d e^{2\\cos x}$",
+          "marks": 1.0,
+          "guidance": "$1$ and $-1$ for $u$, $0$ and $\\pi$ for $x$.\ne.g. $ce^2 + de^2 - (-ce^{-2} + de^{-2})$. Not decimals.\nAllow one sign error at most in going from $cue^{2u} + de^{2u}$ or $c\\cos x e^{2\\cos x} + d e^{2\\cos x}$ to $ce^2 + de^2 - (-ce^{-2} + de^{-2})$.\n$[e^2 - \\frac{1}{2}e^2 - (-e^{-2} - \\frac{1}{2}e^{-2})]$.\nComplete reversal of sign by converting back to $\\cos x$ and not making $x=0$ upper limit is DM0 A0."
+        },
+        {
+          "label": "A1",
+          "description": "Obtain $\\frac{1}{2}e^2 + \\frac{3}{2}e^{-2}$",
+          "marks": 1.0,
+          "guidance": "ISW\nOr equivalent 2-term expression e.g. $\\frac{e^4+3}{2e^2}$ or $\\frac{e^2+3e^{-2}}{2}$."
+        }
+      ],
+      "examiner_notes": null
+    },
+    {
+      "question_number": "8",
+      "total_marks": 8.0,
+      "steps": [
+        {
+          "label": "B1",
+          "description": "Separate the variables correctly",
+          "marks": 1.0,
+          "guidance": "$\\frac{y}{y^2+4}dy = \\frac{1}{x^2}dx$."
+        },
+        {
+          "label": "B1",
+          "description": "Obtain $\\ln x$",
+          "marks": 1.0,
+          "guidance": null
+        },
+        {
+          "label": "*M1",
+          "description": "Split the fraction and integrate to obtain $p\\ln(y^2+4)$ or $q\\tan^{-1}\\frac{y}{2}$ correctly",
+          "marks": 1.0,
+          "guidance": "Only following subdivision into $\\frac{y}{y^2+4} + \\frac{4}{y^2+4}$.\nIf no subdivision seen then both terms $p\\ln(y^2+4)$ and $q\\tan^{-1}\\frac{y}{2}$ must be present."
+        },
+        {
+          "label": "A1",
+          "description": "Obtain $\\frac{1}{2}\\ln(y^2+4)$",
+          "marks": 1.0,
+          "guidance": null
+        },
+        {
+          "label": "A1",
+          "description": "Obtain $2\\tan^{-1}\\frac{y}{2}$",
+          "marks": 1.0,
+          "guidance": null
+        },
+        {
+          "label": "DM1",
+          "description": "Use $(4, 2\\sqrt{3})$ in an expression containing at least 2 of $a\\ln x, b\\ln(y^2+4)$ and $c\\tan^{-1}\\frac{y}{2}$ to obtain constant of integration",
+          "marks": 1.0,
+          "guidance": "Allow one sign or arithmetic error e.g. $\\frac{2\\pi}{3}$.\nMay use $(4, 2\\sqrt{3})$ and $(x, 2)$ as limits to find $x$ for the final 3 marks."
+        },
+        {
+          "label": "A1",
+          "description": "Correct solution (any form)",
+          "marks": 1.0,
+          "guidance": "However solution not asked for so allow.\ne.g. $\\frac{1}{2}\\ln(y^2+4) + 2\\tan^{-1}\\frac{y}{2} = \\ln x + \\frac{2\\pi}{3}$ or $\\frac{1}{2}\\ln(y^2+4) + 2\\tan^{-1}\\frac{y}{2} = \\ln x + 2\\tan^{-1}\\sqrt{3} + \\frac{1}{2}\\ln 16 - \\ln 4$."
+        },
+        {
+          "label": "A1",
+          "description": "Obtain $\\sqrt{8}e^{-\\frac{\\pi}{6}}$ or $1.68$ or more accurate or $2\\sqrt{2}e^{-\\frac{\\pi}{6}}$ or $\\frac{\\sqrt{8}}{e^{\\pi/6}}$ or $e^{0.516}$",
+          "marks": 1.0,
+          "guidance": "ISW Must remove $\\ln$ so $x = e^{(\\ln 2\\sqrt{2} - \\pi/6)}$."
+        }
+      ],
+      "examiner_notes": "Alternative method for first *M1 A1 A1:\n- **M1***: $p((y^2+4)\\tan^{-1}\\frac{y}{2} - \\int \\tan^{-1}\\frac{y}{2} dy)$. Allow sign error.\n- **A1**: $(y^2+4)\\tan^{-1}\\frac{y}{2} - \\frac{1}{2}y + \\frac{1}{2}\\ln(y^2+4)$.\n- **A1**: Obtain $2\\tan^{-1}\\frac{y}{2} + \\frac{1}{2}\\ln(y^2+4)$."
+    },
+    {
+      "question_number": "9",
+      "total_marks": 4.0,
+      "steps": [
+        {
+          "label": "M1",
+          "description": "Perform scalar product of direction vectors and set result equal to zero",
+          "marks": 1.0,
+          "guidance": "$2c+6+4=0$."
+        },
+        {
+          "label": "M1",
+          "description": "Use $P$ to find the value of $\\lambda$",
+          "marks": 1.0,
+          "guidance": "$|3-2\\lambda| = 7 \\Rightarrow \\lambda = -2$ [$a+\\lambda c = 4, b+4\\lambda = -2$].\nEquation for line $l$ may contain $-$ instead of $+$ leading to $\\lambda = 2$ all marks available."
+        },
+        {
+          "label": "A1",
+          "description": "Obtain $c=-5$ or $b=6$",
+          "marks": 1.0,
+          "guidance": null
+        },
+        {
+          "label": "A1",
+          "description": "$a=-6, b=6$ and $c=-5$ all correct",
+          "marks": 1.0,
+          "guidance": "SC1: Use $P$ to find the value of $a$ M1.\nSubstitute $\\lambda = -2$ into point $P$, so $a-2c=4$, and put $\\mu = -1$ and $\\lambda = -1$ into $l$ so $a-c=-1$, then solve to obtain $a=-6, b=6$ and $c=-5$.\nAll 3 values correct A1.\nMax 2/4."
+        }
+      ],
+      "examiner_notes": null
+    },
+    {
+      "question_number": "9",
+      "total_marks": 6.0,
+      "steps": [
+        {
+          "label": "B1",
+          "description": "Find $\\vec{PQ}$ (or $\\vec{QP}$) for a general point $Q$ on $m$",
+          "marks": 1.0,
+          "guidance": "$\\vec{PQ}$ or $\\vec{QP} = \\begin{pmatrix} -3+2\\mu \\\\ -5-3\\mu \\\\ 5+\\mu \\end{pmatrix}$.\nCould be their $a, b, c$ and $\\lambda$ values provided M1 M1 gained in (a).\nAllow expression in answer column."
+        },
+        {
+          "label": "M1*",
+          "description": "Equate the scalar product of $\\vec{PQ}$ (or $\\vec{QP}$) and a direction vector for $m$ to zero and obtain an equation in $\\mu$",
+          "marks": 1.0,
+          "guidance": "$(2(-3+2\\mu) - 3(-5-3\\mu) + (5+\\mu)) = 0$.\nAllow $\\vec{PQ} = \\vec{OQ} + \\vec{OP}$ sign problem."
+        },
+        {
+          "label": "A1",
+          "description": "Solve and obtain $\\mu = -1$",
+          "marks": 1.0,
+          "guidance": "$|\\vec{PQ}|^2 = (-3+2\\mu)^2 + (-5-3\\mu)^2 + (5+\\mu)^2$.\n$[= 14(\\mu+1)^2+45]$.\nMin when $\\mu = -1$ or by differentiation."
+        },
+        {
+          "label": "A1",
+          "description": "Obtain $\\vec{OQ} = -\\mathbf{i}+5\\mathbf{j}+2\\mathbf{k}$ or $\\vec{PQ} = -5\\mathbf{i}-2\\mathbf{j}+4\\mathbf{k}$\nMust be labelled correctly",
+          "marks": 1.0,
+          "guidance": "The working may be in (a) provided at least this result is used in (b)."
+        },
+        {
+          "label": "DM1",
+          "description": "Carry out a method to find the position vector of $R$",
+          "marks": 1.0,
+          "guidance": "e.g. Use $\\vec{OR} = \\vec{OP} + \\frac{5}{2}\\vec{PQ}$ or $\\vec{OR} = \\vec{OQ} + \\frac{3}{2}\\vec{PQ}$ or $\\vec{OR} = \\frac{5}{2}\\vec{OQ} - \\frac{3}{2}\\vec{OP}$ or $2\\vec{QR} = 2(\\vec{OR}-\\vec{OQ}) = 3\\vec{PQ}$ where $\\vec{OR} = (x, y, z)$.\n$\\vec{PQ}$ used in all these approaches, may be incorrect, must be in the correct direction, i.e. not using $\\vec{QP}$ for $\\vec{PQ}$."
+        },
+        {
+          "label": "A1",
+          "description": "Obtain $\\frac{17}{2}\\mathbf{i}+2\\mathbf{j}+8\\mathbf{k}$ from correct working",
+          "marks": 1.0,
+          "guidance": "Accept coordinates.\nDon't accept $\\frac{17}{2}\\mathbf{i} + \\frac{4}{2}\\mathbf{j} + \\frac{16}{2}\\mathbf{k}$.\nSC2 Equate lines, attempt to find $\\mu = -1$ or $\\lambda = -1$ M1*.\n$\\vec{OQ} = -\\mathbf{i}+5\\mathbf{j}+2\\mathbf{k}$ A1.\nAttempt to find $\\vec{OQ}$ using other parameter value DM1.\n$\\vec{OQ} = -\\mathbf{i}+5\\mathbf{j}+2\\mathbf{k}$ therefore intersect A1.\nThen use main scheme for the final DM1 A1.\nFirst DM1 A1 are available if they show the 3 coordinates are consistent for the 2 parameter values instead of attempting to find $\\vec{OQ}$ using the other parameter value and then showing intersection."
+        }
+      ],
+      "examiner_notes": "Alternative method for DM1:\n- **OR** = $(4, 7, -2) + t(-5, -2, 4)$ $\\vec{QR} = \\vec{OR} - \\vec{OQ}$\n- Solve $|\\vec{QR}|^2 = \\frac{9}{4}|\\vec{PQ}|^2$ or $|\\vec{QR}| = \\frac{3}{2}|\\vec{PQ}|$ $t = 2.5$"
+    },
+    {
+      "question_number": "10",
+      "total_marks": 5.0,
+      "steps": [
+        {
+          "label": "B1",
+          "description": "State or imply the form $\\frac{A}{1+2x} + \\frac{B}{3-x} + \\frac{C}{(3-x)^2}$",
+          "marks": 1.0,
+          "guidance": "Alternative form: $\\frac{A}{1+2x} + \\frac{Dx+E}{(3-x)^2}$."
+        },
+        {
+          "label": "M1",
+          "description": "Use a correct method to find a constant",
+          "marks": 1.0,
+          "guidance": "Incorrect format for partial fractions: Allow M1 and a possible A1 if obtain one of these correct values. Max 2/5.\nAllow M1 even if multiply up by $(1+2x)(3-x)^2$."
+        },
+        {
+          "label": "A1",
+          "description": "Obtain one of $A=2, B=2$ and $C=-3$",
+          "marks": 1.0,
+          "guidance": "Alternative form: obtain one of $A=2, D=-2$ and $E=3$."
+        },
+        {
+          "label": "A1",
+          "description": "Obtain a second value",
+          "marks": 1.0,
+          "guidance": null
+        },
+        {
+          "label": "A1",
+          "description": "Obtain the third value",
+          "marks": 1.0,
+          "guidance": "Do not need to substitute values back into original form.\nIf $\\frac{A}{1+2x} + \\frac{B}{3-x} + \\frac{Cx+D}{(3-x)^2}$ B0 but M1 A1 for A, A1 for B and A1 for C and D. If C=0 then recovers B1 from above."
+        }
+      ],
+      "examiner_notes": null
+    },
+    {
+      "question_number": "10",
+      "total_marks": 5.0,
+      "steps": [
+        {
+          "label": "M1",
+          "description": "Use a correct method to obtain the first two terms of one of the unsimplified expansions $(1+2x)^{-1}, (3-x)^{-1}, (3-x)^{-2}$",
+          "marks": 1.0,
+          "guidance": "$(1+2x)^{-1} = 1+(-1)(2x)+...$\n$(1-\\frac{x}{3})^{-1} = 1+(-1)(-\\frac{x}{3})+...$\n$(1-\\frac{x}{3})^{-2} = 1+(-2)(-\\frac{x}{3})+...$\n$(3-x)^{-1} = 3^{-1}+(-1)3^{-2}(-x)+...$\n$(3-x)^{-2} = 3^{-2}+(-2)3^{-3}(-x)+...$"
+        },
+        {
+          "label": "A1 FT",
+          "description": "Obtain the correct unsimplified expansions up to the term in $x^2$ for each partial fraction",
+          "marks": 1.0,
+          "guidance": "Follow through on their $A, B, C$.\n$A(1+(-1)(2x)+((-1)(-2)/2)(2x)^2+...)$\n$B(1+(-1)(-x/3)+((-1)(-2)/2)(-x/3)^2+...)$\n$C(1+(-2)(-x/3)+((-2)(-3)/2)(-x/3)^2+...)$.\nMust be their coefficients from (a) but may be unsimplified expansions for FT marks.\nIf correct, expect to see\n$2(1-2x+(2x)^2)$ or $2-4x+8x^2$\n$\\frac{2}{3}(1+\\frac{x}{3}+\\frac{x^2}{9})$ or $\\frac{2}{3}+\\frac{2}{9}x+\\frac{2}{27}x^2$\n$-\\frac{3}{9}(1+\\frac{2x}{3}+\\frac{x^2}{9})$ or $-\\frac{1}{3}-\\frac{2}{9}x-\\frac{1}{9}x^2$"
+        },
+        {
+          "label": "A1 FT",
+          "description": "If correct, should be working with $\\frac{2}{1+2x} + \\frac{2}{3-x} - \\frac{3}{(3-x)^2}$ or $\\frac{2}{1+2x} + \\frac{-2x+3}{(3-x)^2}$",
+          "marks": 1.0,
+          "guidance": null
+        },
+        {
+          "label": "A1",
+          "description": "Obtain final answer $\\frac{7}{3} - 4x + \\frac{215}{27}x^2$",
+          "marks": 1.0,
+          "guidance": "Accept $2\\frac{1}{3}-4x+7\\frac{26}{27}x^2$. No ISW."
+        }
+      ],
+      "examiner_notes": "Alternative Method for Question 10(b):\n- **M1***: For the first two terms of an expanded partial fraction, following their $A, D, E$.\n- **A1FT**: $A(1+(-1)(2x)+((-1)(-2)/2)(2x)^2+...) + (Dx+E)\\frac{1}{3^2}(1+(-2)(-x/3)+((-2)(-3)/2)(-x/3)^2+...)$\n- **A1FT**: $2(1-2x+(2x)^2+...) + \\frac{-2x+3}{9}(1+\\frac{2x}{3}+(\\frac{x}{3})^2+...)$\n- **DM1**: Multiply out fully. Provided $DE \\ne 0$. Ignore cubic terms and above. Allow error in one term but all terms must be present. If correct, expect to see $2-4x+8x^2 - \\frac{2}{9}x - \\frac{4}{27}x^2 + \\frac{1}{3} + \\frac{2}{9}x + \\frac{1}{9}x^2$.\n- **A1**: Obtain final answer $\\frac{7}{3} - 4x + \\frac{215}{27}x^2$. Accept $2\\frac{1}{3}-4x+7\\frac{26}{27}x^2$. No ISW.\n\nAlternative Method for Question 10(b): Maclaurin's Series\n- **B1 FT**: Correct derivatives for $A(1+2x)^{-1}, B(3-x)^{-1}$ and $C(3-x)^{-2}$. $(-1)(2)A(1+2x)^{-2}, (-1)(-1)B(3-x)^{-2}$ and $(-2)(-1)C(3-x)^{-3}$.\n- **B1 FT**: One of following $(-2)(2)(-1)(2)A(1+2x)^{-3}, (-2)(-1)(-1)(-1)B(3-x)^{-3}$ and $(-3)(-1)(-2)(-1)C(3-x)^{-4}$.\n- **B1 FT**: All correct.\n- **M1**: Substitute in $f(0)+xf'(0)+\\frac{x^2}{2}f''(0)$.\n- **A1**: Obtain final answer $\\frac{7}{3}-4x+\\frac{215}{27}x^2$. Accept $2\\frac{1}{3}-4x+7\\frac{26}{27}x^2$. No ISW."
+    },
+    {
+      "question_number": "11",
+      "total_marks": 5.0,
+      "steps": [
+        {
+          "label": "M1",
+          "description": "Multiply numerator and denominator by $(3-ai)$",
+          "marks": 1.0,
+          "guidance": "Must perform complete multiplications but need not simplify $i^2$. Can have errors but no term duplicated or missing.\n$(5a-2i)(3-ai) = 15a - 5a^2i - 6i + 2ai^2$.\n$\\frac{13a - i(5a^2+6)}{9+a^2}$ M0 M1 A0.\nNo working so unsure if denominator multiplied by $3-ai$ M1 M1 A0."
+        },
+        {
+          "label": "M1",
+          "description": "Use $i^2 = -1$ at least once and separate real and imaginary parts",
+          "marks": 1.0,
+          "guidance": null
+        },
+        {
+          "label": "A1",
+          "description": "Obtain $\\frac{13a - i(5a^2+6)}{9+a^2}$ or $\\frac{13a}{9+a^2} - \\frac{5a^2+6}{9+a^2}i$",
+          "marks": 1.0,
+          "guidance": "OF\nIf $15a-2a=13a$ seen later award this A1."
+        },
+        {
+          "label": "M1",
+          "description": "Use $\\arg z$ to form equation in $a$",
+          "marks": 1.0,
+          "guidance": "Allow expression given in answer column or $5a^2+6 = \\pm 13a$.\nor use $-(x+xi) = (13a-i(5a^2+6))/(9+a^2)$ and eliminate $x$ so $5a^2+6 = \\pm 13a$ M1."
+        },
+        {
+          "label": "A1",
+          "description": "Obtain $a=2$",
+          "marks": 1.0,
+          "guidance": "Need to reject $a = -\\frac{3}{5}$ or ignore it in future work.\nMay not see second root, but if present, must be $a = -\\frac{3}{5}$."
+        }
+      ],
+      "examiner_notes": "Alternative Method 1 for the first four marks:\n- **M1**: $\\arg z = \\arg(5a-2i) - \\arg(3+ai)$\n- **M1**: $\\tan^{-1}(-\\frac{2}{5a}) - \\tan^{-1}(\\frac{a}{3})$\n- **A1**: $\\tan^{-1}\\left(\\frac{-\\frac{2}{5a} - \\frac{a}{3}}{1 + (-\\frac{2}{5a})(\\frac{a}{3})}\\right) = \\tan^{-1}\\left(\\frac{-6-5a^2}{15a-2a}\\right)$ or $\\tan^{-1}\\left(\\frac{5a^2+6}{13a}\\right)$\n- **M1**: Equate their $\\tan^{-1}\\left(\\frac{5a^2+6}{13a}\\right)$ to $-\\frac{\\pi}{4}$. Then as original scheme for final 2 marks.\n\nAlternative Method 2 for the first four marks:\n- **M1 A1**: $(x+iy)(3+ai) = 5a-2i$. $3x-ay=5a$ and $ax+3y=-2$.\n- **M1**: $x=\\pm y$. Find $x$ or $y$ in terms of $a$, e.g. $x=\\frac{5a-2}{3-a}$ or $x=\\frac{5a-2}{3+a}$.\n- **M1**: Substitute in other equation, for example $3\\left(\\frac{5a-2}{3-a}\\right) + a\\left(\\frac{5a-2}{3-a}\\right) = 5a$. Then as original scheme for final 2 marks."
+    },
+    {
+      "question_number": "11",
+      "total_marks": 3.0,
+      "steps": [
+        {
+          "label": "B1",
+          "description": "State $\\arg(z^3) = -\\pi$ or evaluate from $z=b-bi$ or from $-2b^3(1+i)$",
+          "marks": 1.0,
+          "guidance": "If 2 different values given award B0.\nDo not ISW."
+        },
+        {
+          "label": "M1",
+          "description": "Complete method to obtain $r$ from their $z$",
+          "marks": 1.0,
+          "guidance": "$|z^3| = (\\sqrt{x^2+y^2})^3$.\nIf $z$ correct, may see $|z| = (\\sqrt{2^2+(-2)^2})$.\nor $|z^3| = \\sqrt{(-16)^2+(-16)^2}$."
+        },
+        {
+          "label": "A1",
+          "description": "$r=16\\sqrt{2}$",
+          "marks": 1.0,
+          "guidance": "CAO\nA1 if $z=2-2i$ obtained correctly.\nor $z=$ used with $a=2$ found correctly, otherwise A0XP.\nMay see $\\arg$ and $r$ given in a final answer i.e. $16\\sqrt{2}e^{-i\\frac{3\\pi}{4}}$.\nAllow this form for $\\arg$ and $r$ to collect full marks, even if $i$ missing.\nIgnore answers outside the given interval.\nIf 2 different values given award A0."
+        }
+      ],
+      "examiner_notes": null
+    }
+  ]
+}

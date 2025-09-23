@@ -1,0 +1,224 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 32 45% 96%;
+    --foreground: 26 30% 20%;
+
+    --card: 30 42% 99%;
+    --card-foreground: 26 30% 22%;
+
+    --popover: 30 42% 99%;
+    --popover-foreground: 26 30% 22%;
+
+    --primary: 24 70% 48%;
+    --primary-foreground: 32 100% 96%;
+    --primary-soft: 24 50% 94%;
+    --primary-hover: 24 70% 42%;
+
+    --secondary: 32 35% 90%;
+    --secondary-foreground: 26 28% 30%;
+    --secondary-soft: 32 25% 95%;
+
+    --muted: 30 20% 88%;
+    --muted-foreground: 26 15% 42%;
+
+    --accent: 18 65% 54%;
+    --accent-foreground: 32 100% 96%;
+    --accent-soft: 18 40% 92%;
+
+    --success: 146 45% 40%;
+    --success-foreground: 120 20% 96%;
+    --warning: 38 80% 55%;
+    --warning-foreground: 30 30% 18%;
+
+    --destructive: 5 70% 52%;
+    --destructive-foreground: 30 30% 96%;
+
+    --border: 28 28% 82%;
+    --input: 32 30% 90%;
+    --ring: 24 70% 46%;
+
+    --radius: 0.75rem;
+
+    --gradient-primary: linear-gradient(135deg, hsl(24 70% 48%), hsl(16 70% 52%));
+    --gradient-soft: linear-gradient(135deg, hsl(30 45% 96%), hsl(24 40% 92%));
+    --gradient-accent: linear-gradient(135deg, hsl(18 65% 54%), hsl(32 65% 48%));
+
+    --shadow-soft: 0 1px 3px hsl(26 30% 20% / 0.06), 0 1px 2px hsl(26 30% 20% / 0.08);
+    --shadow-medium: 0 4px 12px hsl(26 30% 20% / 0.08), 0 2px 4px hsl(26 30% 20% / 0.06);
+    --shadow-strong: 0 8px 26px hsl(26 30% 20% / 0.15), 0 4px 10px hsl(26 30% 20% / 0.08);
+
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-spring: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+
+    --sidebar-background: 32 38% 95%;
+    --sidebar-foreground: 26 25% 30%;
+    --sidebar-primary: 24 60% 40%;
+    --sidebar-primary-foreground: 32 100% 96%;
+    --sidebar-accent: 30 24% 88%;
+    --sidebar-accent-foreground: 26 30% 28%;
+    --sidebar-border: 28 30% 80%;
+    --sidebar-ring: 24 70% 46%;
+  }
+
+  .dark {
+    --background: 26 24% 12%;
+    --foreground: 24 10% 92%;
+
+    --card: 26 24% 15%;
+    --card-foreground: 24 10% 92%;
+
+    --popover: 26 24% 15%;
+    --popover-foreground: 24 10% 92%;
+
+    --primary: 24 65% 55%;
+    --primary-foreground: 26 25% 10%;
+
+    --secondary: 26 18% 22%;
+    --secondary-foreground: 24 10% 92%;
+
+    --muted: 26 18% 22%;
+    --muted-foreground: 26 12% 65%;
+
+    --accent: 18 55% 55%;
+    --accent-foreground: 24 10% 92%;
+
+    --destructive: 6 70% 45%;
+    --destructive-foreground: 24 10% 92%;
+
+    --border: 26 18% 22%;
+    --input: 26 18% 22%;
+    --ring: 24 60% 50%;
+
+    --sidebar-background: 26 24% 12%;
+    --sidebar-foreground: 24 10% 92%;
+    --sidebar-primary: 24 60% 48%;
+    --sidebar-primary-foreground: 24 10% 92%;
+    --sidebar-accent: 26 18% 20%;
+    --sidebar-accent-foreground: 24 10% 92%;
+    --sidebar-border: 24 18% 22%;
+    --sidebar-ring: 24 60% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-muted;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-muted-foreground/30 rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-muted-foreground/50;
+  }
+}
+
+@layer components {
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+
+  .gradient-soft {
+    background: var(--gradient-soft);
+  }
+
+  .gradient-accent {
+    background: var(--gradient-accent);
+  }
+
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+
+  .shadow-medium {
+    box-shadow: var(--shadow-medium);
+  }
+
+  .shadow-strong {
+    box-shadow: var(--shadow-strong);
+  }
+
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+
+  .transition-spring {
+    transition: var(--transition-spring);
+  }
+
+  .math-content {
+    @apply leading-relaxed;
+  }
+
+  .math-content .katex {
+    @apply text-base;
+  }
+
+  /* Marking token chips inside rendered solution/notes */
+  .ms-chip {
+    @apply inline-flex items-center rounded-full border px-1.5 py-0.5 text-[10px] font-semibold align-middle whitespace-nowrap;
+    border-color: #E7D7C1;
+    background-color: #EFE7DC;
+    color: #7B5B3A;
+    margin: 0 0.25rem;
+  }
+
+  .ms-chip-m {
+    background-color: #FDF1E6;
+    color: #A15E1F;
+  }
+
+  .ms-chip-a {
+    background-color: #E3F6ED;
+    color: #2F7D5C;
+  }
+
+  .ms-chip-b {
+    background-color: #E6EEF8;
+    color: #2D5A88;
+  }
+
+  .ms-chip-dm {
+    background-color: #F4E4D4;
+    color: #7B5B3A;
+  }
+
+  .ms-chip-sc {
+    background-color: #F9EAF0;
+    color: #A23B61;
+  }
+
+  .ms-chip-isw {
+    background-color: #EEE;
+    color: #555;
+  }
+
+  .question-card {
+    @apply transition-smooth hover:shadow-medium;
+  }
+
+  .upload-zone {
+    @apply border-dashed border-2 transition-smooth;
+  }
+
+  .upload-zone.dragover {
+    @apply border-primary bg-primary/5;
+  }
+}
