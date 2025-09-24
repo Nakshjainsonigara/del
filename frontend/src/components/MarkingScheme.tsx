@@ -24,10 +24,13 @@ interface ParsedAlternatives {
 }
 
 const STEP_LABEL_PATTERN = /^\*?(?:[A-Z]{1,2}\d{0,2})(?:\s?(?:FT|[A-Z]{1,2}))?(?:\*?)\b/;
+const INLINE_LABEL_PATTERN = /\((\*?(?:[A-Z]{1,2}\d{0,2})(?:\s?(?:FT|[A-Z]{1,2}))?(?:\*?))[^)]*\)/;
 
 const normalizeLabel = (label: string | undefined | null): string | undefined => {
   if (!label) return undefined;
-  return label.replace(/\s+/g, "");
+  const compact = label.replace(/\s+/g, "");
+  const coreMatch = compact.match(/^\*?[A-Z]{1,2}\d{0,2}(?:FT)?\*?/);
+  return coreMatch ? coreMatch[0] : compact;
 };
 
 const parseAlternativeNotes = (notes: string | null | undefined): ParsedAlternatives => {
@@ -56,6 +59,24 @@ const parseAlternativeNotes = (notes: string | null | undefined): ParsedAlternat
     if (labelMatch) {
       const rawLabel = labelMatch[0];
       const remainder = line.slice(rawLabel.length).trim().replace(/^[:\-\u2013\.]\s*/, "");
+      flush();
+      current = {
+        label: rawLabel,
+        content: remainder,
+      };
+      return;
+    }
+
+    const inlineMatch = line.match(INLINE_LABEL_PATTERN);
+    if (inlineMatch) {
+      const rawLabel = inlineMatch[1];
+      const guidanceRaw = inlineMatch[0]
+        .replace(/[()]/g, "")
+        .replace(rawLabel, "")
+        .trim()
+        .replace(/^[:\-\u2013,\s]+/, "");
+      const baseContent = line.replace(inlineMatch[0], "").trim().replace(/^[:\-\u2013\.]\s*/, "");
+      const remainder = guidanceRaw ? `${baseContent}\nGuidance: ${guidanceRaw}` : baseContent;
       flush();
       current = {
         label: rawLabel,
