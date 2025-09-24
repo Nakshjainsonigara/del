@@ -3,12 +3,12 @@ import { Award, ChevronDown } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
-import type { MarkingScheme } from "@/types/api";
+import type { MarkingScheme as MarkingSchemeModel } from "@/types/api";
 import { MathRenderer } from "@/components/MathRenderer";
 import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "@/components/ui/collapsible";
 
 interface MarkingSchemeProps {
-  markingScheme: MarkingScheme;
+  markingScheme: MarkingSchemeModel;
   className?: string;
 }
 
@@ -75,6 +75,10 @@ const parseAlternativeNotes = (notes: string | null | undefined): ParsedAlternat
 
   flush();
 
+  if (steps.length === 0) {
+    return { steps: [] };
+  }
+
   return {
     heading: headingParts.length > 0 ? headingParts.join("\n") : undefined,
     steps,
@@ -128,6 +132,7 @@ export const MarkingScheme = ({ markingScheme, className = "" }: MarkingSchemePr
   const [showAlternatives, setShowAlternatives] = useState(false);
   const alternativeNotes = markingScheme.examiner_notes?.trim();
   const alternativeData = useMemo(() => parseAlternativeNotes(alternativeNotes), [alternativeNotes]);
+  const alternativeAvailable = Boolean(alternativeData.heading || alternativeData.steps.length > 0);
 
   return (
     <Card className={cn("shadow-soft", className)}>
@@ -165,7 +170,7 @@ export const MarkingScheme = ({ markingScheme, className = "" }: MarkingSchemePr
             })}
           </div>
         </div>
-        {alternativeData.steps.length > 0 && (
+        {alternativeAvailable && (
           <Collapsible open={showAlternatives} onOpenChange={setShowAlternatives}>
             <CollapsibleTrigger asChild>
               <button
@@ -186,20 +191,24 @@ export const MarkingScheme = ({ markingScheme, className = "" }: MarkingSchemePr
                 {alternativeData.heading && (
                   <MathRenderer content={alternativeData.heading} className="text-sm text-[#4B3A2C]" />
                 )}
-                <div className="relative">
-                  <div className="absolute left-4 top-0 bottom-0 w-px bg-[#E7D7C1]" />
-                  <div className="space-y-6">
-                    {alternativeData.steps.map((step, index) => (
-                      <StepCard
-                        key={`alt-${index}-${step.label ?? index}`}
-                        position={index + 1}
-                        label={step.label}
-                        marks={step.marks}
-                        content={step.content ?? undefined}
-                      />
-                    ))}
+                {alternativeData.steps.length > 0 ? (
+                  <div className="relative">
+                    <div className="absolute left-4 top-0 bottom-0 w-px bg-[#E7D7C1]" />
+                    <div className="space-y-6">
+                      {alternativeData.steps.map((step, index) => (
+                        <StepCard
+                          key={`alt-${index}-${step.label ?? index}`}
+                          position={index + 1}
+                          label={step.label}
+                          marks={step.marks}
+                          content={step.content ?? undefined}
+                        />
+                      ))}
+                    </div>
                   </div>
-                </div>
+                ) : (
+                  alternativeNotes && <MathRenderer content={alternativeNotes} className="text-sm text-[#4B3A2C]" />
+                )}
               </div>
             </CollapsibleContent>
           </Collapsible>
