@@ -10,7 +10,6 @@ storage/
 __pycache__/
 *.pyc
 anssolver_backend.egg-info/
-model_config.toml
 
 # Node.js / Frontend
 node_modules/
