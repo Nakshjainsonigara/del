@@ -138,7 +138,6 @@ def _with_retries(call: Callable[[], genai_types.GenerateContentResponse]) -> ge
         raise last_error
     raise RuntimeError("Gemini call failed without raising ServerError")
 
-
 def parse_paper(
     *,
     paper: Paper,
@@ -176,6 +175,8 @@ def parse_paper(
             "For every question number present you must emit: questionNumber, totalMarks, and a steps array. "
             "Each step must copy the mark code from the Marks column into `label`, use the Answer column text for `description`, "
             "preserve the Guidance/Notes column verbatim in `guidance` (empty string if none), and provide the numeric mark value in `marks`. "
+            "When the table includes sections labelled 'Alternative method', 'Alternative approach', or similar, do not list those rows in the primary `steps` array. "
+            "Instead, summarise or transcribe the alternative method block inside `notes`, keeping the original order, wording, and mark attributions in plain text. "
             "Render all mathematical expressions in LaTeX enclosed by $...$ for inline math (or \\[...\\] for multi-line). Convert fractions, logarithms, exponents, etc., to LaTeX form (e.g. $\\ln\\left(\\frac{x+5}{x}\\right)$, $e^{5+\\ln x}$). "
             "Keep the original ordering and wording, include alternative approaches and examiner comments within guidance, and place any overarching comments inside `notes`."
         )

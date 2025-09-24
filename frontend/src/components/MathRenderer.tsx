@@ -45,8 +45,12 @@ export const MathRenderer = ({ content, className = "" }: MathRendererProps) => 
 
       const wrapAligned = (source: string) =>
         source.replace(/\\begin{aligned}([\s\S]*?)\\end{aligned}/gi, (match, inner, offset, text) => {
-          const preceding = text.slice(Math.max(0, offset - 2), offset);
-          if (preceding === "\\[" || preceding === "$$") {
+          const uptoStart = text.slice(0, offset);
+          const trimmed = uptoStart.trimEnd();
+          if (trimmed.endsWith("\\[")) {
+            return match;
+          }
+          if (trimmed.endsWith("$$")) {
             return match;
           }
           return `\\[\\begin{aligned}${inner}\\end{aligned}\\]`;
@@ -189,6 +193,7 @@ export const MathRenderer = ({ content, className = "" }: MathRendererProps) => 
           .replace(/\\begin\{itemize\}/gi, "")
           .replace(/\\end\{itemize\}/gi, "")
           .replace(/\\item\s*/gi, "• ")
+          .replace(/\\\\(?=\s|$)/g, "<br>")
           .replace(/\n\n/g, "</p><p>")
           .replace(/\n/g, "<br>")
           .replace(/\*\*(.*?)\*\*/g, "<strong>$1</strong>");
